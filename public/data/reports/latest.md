@@ -1,17 +1,17 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-03T16:37:20Z (rule-based analyst).
-- Snapshot generated: 2026-12-03T16:37:14Z.
+- Report generated: 2026-12-04T09:02:00Z (rule-based analyst).
+- Snapshot generated: 2026-12-04T09:01:53Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-03T16:37:14Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,759 Spamhaus DROP networks; 482 ASN-DROP listings; 162,812 DShield source addresses (580,770,724 sensor reports, about the last 30 days); 1,810 CISA KEV catalog entries.
-The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (39,557 source addresses), People's Republic of China (25,158 source addresses), Canada (6,790 source addresses), Pakistan (5,699 source addresses), Russia (5,393 source addresses).
+WorldShield SOC refreshed its public-feed cache at 2026-12-04T09:01:53Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,759 Spamhaus DROP networks; 482 ASN-DROP listings; 163,013 DShield source addresses (611,500,991 sensor reports, about the last 30 days); 1,811 CISA KEV catalog entries.
+The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (39,622 source addresses), People's Republic of China (25,165 source addresses), Canada (6,790 source addresses), Pakistan (5,698 source addresses), Russia (5,392 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
-The newest CISA KEV entry in this cache is CVE-2026-125160 (TYPO3 CMS Information Disclosure Vulnerability), added 2026-11-30. 1 of the listed recent entries are tagged for known ransomware use.
+The newest CISA KEV entry in this cache is CVE-2026-87887 (Acronis Acronis Backup Incorrect Authorization Vulnerability), added 2026-12-03. 1 of the listed recent entries are tagged for known ransomware use.
 Feeds that did not return usable data in this run: abuse.ch URLhaus, abuse.ch ThreatFox. Treat those panels as stale.
 No fetched feed publishes a victim or target country, so this report does not rank target countries or draw attack paths.
 
@@ -24,13 +24,13 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 ## Top threats
 
 **Source countries (DShield source addresses, about 30 days of sensor reports):**
-- United States of America (US): 39,557 — DShield source addresses located in this country.
-- People's Republic of China (CN): 25,158 — DShield source addresses located in this country.
+- United States of America (US): 39,622 — DShield source addresses located in this country.
+- People's Republic of China (CN): 25,165 — DShield source addresses located in this country.
 - Canada (CA): 6,790 — DShield source addresses located in this country.
-- Pakistan (PK): 5,699 — DShield source addresses located in this country.
-- Russia (RU): 5,393 — DShield source addresses located in this country.
-- United Kingdom (GB): 5,149 — DShield source addresses located in this country.
-- Brazil (BR): 4,598 — DShield source addresses located in this country.
+- Pakistan (PK): 5,698 — DShield source addresses located in this country.
+- Russia (RU): 5,392 — DShield source addresses located in this country.
+- United Kingdom (GB): 5,155 — DShield source addresses located in this country.
+- Brazil (BR): 4,599 — DShield source addresses located in this country.
 - Ukraine (UA): 4,495 — DShield source addresses located in this country.
 **Malware families (from tags the feeds themselves published):**
 - QakBot: 4 indicators in the full parse.
@@ -48,6 +48,7 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - AS5061 (DRH-RND, country NL): 1 listings or indicators.
 **Local triage severity on parsed events:** high 1,764, medium 319, low 81. See the method section for how these labels are assigned.
 **Recent CISA Known Exploited Vulnerabilities (catalog dates, not exploit timestamps):**
+- CVE-2026-87887: Acronis Acronis Backup Incorrect Authorization Vulnerability (Acronis Acronis Backup), added 2026-12-03, ransomware campaign use: Unknown.
 - CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability (TYPO3 TYPO3 CMS), added 2026-11-30, ransomware campaign use: Unknown.
 - CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability (Rejetto HTTP File Server (HFS)), added 2026-11-30, ransomware campaign use: Unknown.
 - CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability (OSGeo GeoServer), added 2026-11-27, ransomware campaign use: Unknown.
@@ -55,11 +56,10 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (Drupal Core), added 2026-11-27, ransomware campaign use: Unknown.
 - CVE-2026-103406: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability (Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router), added 2026-11-25, ransomware campaign use: Unknown.
 - CVE-2026-133469: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability (Vates Xen Orchestra), added 2026-11-25, ransomware campaign use: Unknown.
-- CVE-2025-41450: Danfoss AK-SM 800A Series Improper Authentication Vulnerability (Danfoss AK-SM 800A Series), added 2026-11-25, ransomware campaign use: Unknown.
 
 ## Recommended actions
 
-1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-125160, CVE-2026-61500, CVE-2026-120705, CVE-2026-129243, CVE-2026-136716, CVE-2026-103406). Confirm exposure against local inventory before treating a CVE as relevant.
+1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-87887, CVE-2026-125160, CVE-2026-61500, CVE-2026-120705, CVE-2026-129243, CVE-2026-136716). Confirm exposure against local inventory before treating a CVE as relevant.
 2. Give earlier attention to KEV items with known ransomware campaign use: CVE-2024-10441.
 3. Block Feodo Tracker C2 addresses at the perimeter and review outbound traffic to those hosts. The Feodo country field is the location of the C2 address, not a victim country.
 4. Apply Spamhaus DROP and ASN-DROP listings only under Spamhaus terms, and only as a network-control input. Do not republish the raw lists.
