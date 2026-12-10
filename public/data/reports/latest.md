@@ -1,17 +1,17 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-09T15:32:20Z (rule-based analyst).
-- Snapshot generated: 2026-12-09T15:32:08Z.
+- Report generated: 2026-12-10T05:57:19Z (rule-based analyst).
+- Snapshot generated: 2026-12-10T05:57:07Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-09T15:32:08Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,756 Spamhaus DROP networks; 483 ASN-DROP listings; 231,244 DShield source addresses (672,479,319 sensor reports, about the last 30 days); 1,815 CISA KEV catalog entries.
-The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (55,701 source addresses), People's Republic of China (33,502 source addresses), Russia (10,707 source addresses), Canada (7,874 source addresses), Brazil (7,093 source addresses).
+WorldShield SOC refreshed its public-feed cache at 2026-12-10T05:57:07Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,756 Spamhaus DROP networks; 482 ASN-DROP listings; 230,988 DShield source addresses (663,819,423 sensor reports, about the last 30 days); 1,821 CISA KEV catalog entries.
+The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (55,638 source addresses), People's Republic of China (33,486 source addresses), Russia (10,699 source addresses), Canada (7,868 source addresses), Brazil (7,092 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
-The newest CISA KEV entry in this cache is CVE-2026-145693 (Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability), added 2026-12-07. 1 of the listed recent entries are tagged for known ransomware use.
+The newest CISA KEV entry in this cache is CVE-2026-23871 (Meta Platforms WhatsApp Improper Input Validation Vulnerability), added 2026-12-09.
 Feeds that did not return usable data in this run: abuse.ch URLhaus, abuse.ch ThreatFox. Treat those panels as stale.
 No fetched feed publishes a victim or target country, so this report does not rank target countries or draw attack paths.
 
@@ -24,14 +24,14 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 ## Top threats
 
 **Source countries (DShield source addresses, about 30 days of sensor reports):**
-- United States of America (US): 55,701 — DShield source addresses located in this country.
-- People's Republic of China (CN): 33,502 — DShield source addresses located in this country.
-- Russia (RU): 10,707 — DShield source addresses located in this country.
-- Canada (CA): 7,874 — DShield source addresses located in this country.
-- Brazil (BR): 7,093 — DShield source addresses located in this country.
-- Pakistan (PK): 7,031 — DShield source addresses located in this country.
-- United Kingdom (GB): 6,544 — DShield source addresses located in this country.
-- Germany (DE): 6,249 — DShield source addresses located in this country.
+- United States of America (US): 55,638 — DShield source addresses located in this country.
+- People's Republic of China (CN): 33,486 — DShield source addresses located in this country.
+- Russia (RU): 10,699 — DShield source addresses located in this country.
+- Canada (CA): 7,868 — DShield source addresses located in this country.
+- Brazil (BR): 7,092 — DShield source addresses located in this country.
+- Pakistan (PK): 7,027 — DShield source addresses located in this country.
+- United Kingdom (GB): 6,539 — DShield source addresses located in this country.
+- Ukraine (UA): 6,247 — DShield source addresses located in this country.
 **Malware families (from tags the feeds themselves published):**
 - QakBot: 4 indicators in the full parse.
 - Emotet: 1 indicators in the full parse.
@@ -48,26 +48,25 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - AS5061 (DRH-RND, country NL): 1 listings or indicators.
 **Local triage severity on parsed events:** high 1,761, medium 319, low 81. See the method section for how these labels are assigned.
 **Recent CISA Known Exploited Vulnerabilities (catalog dates, not exploit timestamps):**
+- CVE-2026-23871: Meta Platforms WhatsApp Improper Input Validation Vulnerability (Meta Platforms WhatsApp), added 2026-12-09, ransomware campaign use: Unknown.
+- CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability (Linux Kernel), added 2026-12-09, ransomware campaign use: Unknown.
+- CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability (Microsoft .NET Framework), added 2026-12-09, ransomware campaign use: Unknown.
+- CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (F5 BIG-IP APM), added 2026-12-09, ransomware campaign use: Unknown.
+- CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (F5 AI Guardrails and Red Team), added 2026-12-09, ransomware campaign use: Unknown.
+- CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (Cisco Secure Email Gateway), added 2026-12-09, ransomware campaign use: Unknown.
 - CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (Microsoft Exchange Server), added 2026-12-07, ransomware campaign use: Unknown.
 - CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability (Microsoft Azure API Management (APIM)), added 2026-12-04, ransomware campaign use: Unknown.
-- CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (Ping Identity PingIDM), added 2026-12-04, ransomware campaign use: Unknown.
-- CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (Ping Identity PingIDM), added 2026-12-04, ransomware campaign use: Unknown.
-- CVE-2026-87887: Acronis Acronis Backup Incorrect Authorization Vulnerability (Acronis Acronis Backup), added 2026-12-03, ransomware campaign use: Unknown.
-- CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability (TYPO3 TYPO3 CMS), added 2026-11-30, ransomware campaign use: Unknown.
-- CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability (Rejetto HTTP File Server (HFS)), added 2026-11-30, ransomware campaign use: Unknown.
-- CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability (OSGeo GeoServer), added 2026-11-27, ransomware campaign use: Unknown.
 
 ## Recommended actions
 
-1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-145693, CVE-2026-139934, CVE-2026-80325, CVE-2026-80326, CVE-2026-87887, CVE-2026-125160). Confirm exposure against local inventory before treating a CVE as relevant.
-2. Give earlier attention to KEV items with known ransomware campaign use: CVE-2024-10441.
-3. Block Feodo Tracker C2 addresses at the perimeter and review outbound traffic to those hosts. The Feodo country field is the location of the C2 address, not a victim country.
-4. Apply Spamhaus DROP and ASN-DROP listings only under Spamhaus terms, and only as a network-control input. Do not republish the raw lists.
-5. Hunt in local telemetry for the malware families that appear most often in this cache: QakBot, Emotet. Family names are the ones the feeds published.
-6. Treat DShield country totals as sensor-reported source volume over about 30 days, not as a live attack count and not as attribution of a campaign to a government.
-7. Investigate the failed feed fetch(es) (urlhaus, threatfox) and do not make operational decisions from empty panels for those sources.
-8. Correlate every indicator with local logs before blocking or escalating. This cache is a near-real-time public-feed snapshot, not a substitute for internal detection.
-9. Do not draw source-to-target attack paths from this data: the fetched feeds do not name a target country.
+1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-23871, CVE-2026-52910, CVE-2026-142748, CVE-2026-145717, CVE-2026-144435, CVE-2026-131530). Confirm exposure against local inventory before treating a CVE as relevant.
+2. Block Feodo Tracker C2 addresses at the perimeter and review outbound traffic to those hosts. The Feodo country field is the location of the C2 address, not a victim country.
+3. Apply Spamhaus DROP and ASN-DROP listings only under Spamhaus terms, and only as a network-control input. Do not republish the raw lists.
+4. Hunt in local telemetry for the malware families that appear most often in this cache: QakBot, Emotet. Family names are the ones the feeds published.
+5. Treat DShield country totals as sensor-reported source volume over about 30 days, not as a live attack count and not as attribution of a campaign to a government.
+6. Investigate the failed feed fetch(es) (urlhaus, threatfox) and do not make operational decisions from empty panels for those sources.
+7. Correlate every indicator with local logs before blocking or escalating. This cache is a near-real-time public-feed snapshot, not a substitute for internal detection.
+8. Do not draw source-to-target attack paths from this data: the fetched feeds do not name a target country.
 
 ## Method and caveats
 
