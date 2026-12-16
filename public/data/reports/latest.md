@@ -1,17 +1,17 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-15T13:02:58Z (rule-based analyst).
-- Snapshot generated: 2026-12-15T13:02:14Z.
+- Report generated: 2026-12-16T06:35:07Z (rule-based analyst).
+- Snapshot generated: 2026-12-16T06:34:59Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-15T13:02:14Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,754 Spamhaus DROP networks; 497 ASN-DROP listings; 212,813 DShield source addresses (649,098,926 sensor reports, about the last 30 days); 1,826 CISA KEV catalog entries.
-The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (53,207 source addresses), People's Republic of China (30,592 source addresses), Russia (9,260 source addresses), Canada (7,002 source addresses), Brazil (6,581 source addresses).
+WorldShield SOC refreshed its public-feed cache at 2026-12-16T06:34:59Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,752 Spamhaus DROP networks; 497 ASN-DROP listings; 201,667 DShield source addresses (645,753,282 sensor reports, about the last 30 days); 1,828 CISA KEV catalog entries.
+The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (50,001 source addresses), People's Republic of China (29,889 source addresses), Russia (9,000 source addresses), Canada (6,713 source addresses), Brazil (6,296 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
-The newest CISA KEV entry in this cache is CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability), added 2026-12-11. 1 of the listed recent entries are tagged for known ransomware use.
+The newest CISA KEV entry in this cache is CVE-2026-142119 (ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability), added 2026-12-15. 1 of the listed recent entries are tagged for known ransomware use.
 Feeds that did not return usable data in this run: abuse.ch URLhaus, abuse.ch ThreatFox. Treat those panels as stale.
 No fetched feed publishes a victim or target country, so this report does not rank target countries or draw attack paths.
 
@@ -19,19 +19,19 @@ No fetched feed publishes a victim or target country, so this report does not ra
 
 Each bar counts timestamps carried by the feeds during that hour of this cache window. An empty bar means those feeds had no timestamp then, not that an attack did not happen.
 No feed timestamps fell inside this 24-hour cache window, so the timeline is empty. That is a property of the stamps, not evidence that nothing happened.
-Threat-type counts over the full parse, not only the 24-hour window: drop-listing (1,754), phishing (300), sensor-source (100), QakBot (4), Emotet (1).
+Threat-type counts over the full parse, not only the 24-hour window: drop-listing (1,752), phishing (300), sensor-source (100), QakBot (4), Emotet (1).
 
 ## Top threats
 
 **Source countries (DShield source addresses, about 30 days of sensor reports):**
-- United States of America (US): 53,207 — DShield source addresses located in this country.
-- People's Republic of China (CN): 30,592 — DShield source addresses located in this country.
-- Russia (RU): 9,260 — DShield source addresses located in this country.
-- Canada (CA): 7,002 — DShield source addresses located in this country.
-- Brazil (BR): 6,581 — DShield source addresses located in this country.
-- United Kingdom (GB): 6,436 — DShield source addresses located in this country.
-- Pakistan (PK): 6,286 — DShield source addresses located in this country.
-- Germany (DE): 5,924 — DShield source addresses located in this country.
+- United States of America (US): 50,001 — DShield source addresses located in this country.
+- People's Republic of China (CN): 29,889 — DShield source addresses located in this country.
+- Russia (RU): 9,000 — DShield source addresses located in this country.
+- Canada (CA): 6,713 — DShield source addresses located in this country.
+- Brazil (BR): 6,296 — DShield source addresses located in this country.
+- Pakistan (PK): 6,203 — DShield source addresses located in this country.
+- United Kingdom (GB): 6,058 — DShield source addresses located in this country.
+- Germany (DE): 5,561 — DShield source addresses located in this country.
 **Malware families (from tags the feeds themselves published):**
 - QakBot: 4 indicators in the full parse.
 - Emotet: 1 indicators in the full parse.
@@ -46,20 +46,20 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - AS3563 (PILOT-ASN, country US): 1 listings or indicators.
 - AS5060 (DE-KAT, country NL): 1 listings or indicators.
 - AS5061 (DRH-RND, country NL): 1 listings or indicators.
-**Local triage severity on parsed events:** high 1,759, medium 319, low 81. See the method section for how these labels are assigned.
+**Local triage severity on parsed events:** high 1,757, medium 319, low 81. See the method section for how these labels are assigned.
 **Recent CISA Known Exploited Vulnerabilities (catalog dates, not exploit timestamps):**
+- CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability (ONLYOFFICE Workspace), added 2026-12-15, ransomware campaign use: Unknown.
+- CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability (Broadcom VMware vCenter Server), added 2026-12-15, ransomware campaign use: Unknown.
 - CVE-2026-140097: Vite Improper Encoding or Escaping of Output Vulnerability (Vite Vite), added 2026-12-11, ransomware campaign use: Unknown.
 - CVE-2026-136858: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (JetBrains TeamCity), added 2026-12-10, ransomware campaign use: Unknown.
 - CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (Fortinet FortiAnalyzer and FortiManager), added 2026-12-10, ransomware campaign use: Unknown.
 - CVE-2026-0342: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability (Palo Alto Networks PAN-OS), added 2026-12-10, ransomware campaign use: Unknown.
 - CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability (Microsoft Windows), added 2026-12-10, ransomware campaign use: Unknown.
 - CVE-2026-23871: Meta Platforms WhatsApp Improper Input Validation Vulnerability (Meta Platforms WhatsApp), added 2026-12-09, ransomware campaign use: Unknown.
-- CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability (Linux Kernel), added 2026-12-09, ransomware campaign use: Unknown.
-- CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability (Microsoft .NET Framework), added 2026-12-09, ransomware campaign use: Known.
 
 ## Recommended actions
 
-1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-140097, CVE-2026-136858, CVE-2026-147577, CVE-2026-0342, CVE-2026-105519, CVE-2026-23871). Confirm exposure against local inventory before treating a CVE as relevant.
+1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-142119, CVE-2026-123903, CVE-2026-140097, CVE-2026-136858, CVE-2026-147577, CVE-2026-0342). Confirm exposure against local inventory before treating a CVE as relevant.
 2. Give earlier attention to KEV items with known ransomware campaign use: CVE-2026-142748.
 3. Block Feodo Tracker C2 addresses at the perimeter and review outbound traffic to those hosts. The Feodo country field is the location of the C2 address, not a victim country.
 4. Apply Spamhaus DROP and ASN-DROP listings only under Spamhaus terms, and only as a network-control input. Do not republish the raw lists.
