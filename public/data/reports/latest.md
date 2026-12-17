@@ -1,17 +1,17 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-17T16:57:27Z (rule-based analyst).
-- Snapshot generated: 2026-12-17T16:57:18Z.
+- Report generated: 2026-12-17T21:15:33Z (rule-based analyst).
+- Snapshot generated: 2026-12-17T21:15:24Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-17T16:57:18Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,760 Spamhaus DROP networks; 503 ASN-DROP listings; 198,481 DShield source addresses (643,431,093 sensor reports, about the last 30 days); 1,850 CISA KEV catalog entries.
-The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (49,218 source addresses), People's Republic of China (29,617 source addresses), Russia (8,932 source addresses), Canada (6,683 source addresses), Pakistan (6,125 source addresses).
+WorldShield SOC refreshed its public-feed cache at 2026-12-17T21:15:24Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,763 Spamhaus DROP networks; 503 ASN-DROP listings; 196,436 DShield source addresses (617,640,804 sensor reports, about the last 30 days); 1,853 CISA KEV catalog entries.
+The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (48,610 source addresses), People's Republic of China (29,370 source addresses), Russia (8,854 source addresses), Canada (6,631 source addresses), Pakistan (6,108 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
-The newest CISA KEV entry in this cache is CVE-2022-32793 (Apple Multiple Products Out-of-Bounds Write Vulnerability), added 2026-12-16.
+The newest CISA KEV entry in this cache is CVE-2026-151754 (Barracuda Email Security Gateway OS Command Injection Vulnerability), added 2026-12-17.
 Feeds that did not return usable data in this run: abuse.ch URLhaus, abuse.ch ThreatFox. Treat those panels as stale.
 No fetched feed publishes a victim or target country, so this report does not rank target countries or draw attack paths.
 
@@ -19,19 +19,19 @@ No fetched feed publishes a victim or target country, so this report does not ra
 
 Each bar counts timestamps carried by the feeds during that hour of this cache window. An empty bar means those feeds had no timestamp then, not that an attack did not happen.
 No feed timestamps fell inside this 24-hour cache window, so the timeline is empty. That is a property of the stamps, not evidence that nothing happened.
-Threat-type counts over the full parse, not only the 24-hour window: drop-listing (1,760), phishing (300), sensor-source (100), QakBot (4), Emotet (1).
+Threat-type counts over the full parse, not only the 24-hour window: drop-listing (1,763), phishing (300), sensor-source (100), QakBot (4), Emotet (1).
 
 ## Top threats
 
 **Source countries (DShield source addresses, about 30 days of sensor reports):**
-- United States of America (US): 49,218 — DShield source addresses located in this country.
-- People's Republic of China (CN): 29,617 — DShield source addresses located in this country.
-- Russia (RU): 8,932 — DShield source addresses located in this country.
-- Canada (CA): 6,683 — DShield source addresses located in this country.
-- Pakistan (PK): 6,125 — DShield source addresses located in this country.
-- Brazil (BR): 6,082 — DShield source addresses located in this country.
-- United Kingdom (GB): 5,995 — DShield source addresses located in this country.
-- Germany (DE): 5,364 — DShield source addresses located in this country.
+- United States of America (US): 48,610 — DShield source addresses located in this country.
+- People's Republic of China (CN): 29,370 — DShield source addresses located in this country.
+- Russia (RU): 8,854 — DShield source addresses located in this country.
+- Canada (CA): 6,631 — DShield source addresses located in this country.
+- Pakistan (PK): 6,108 — DShield source addresses located in this country.
+- Brazil (BR): 6,052 — DShield source addresses located in this country.
+- United Kingdom (GB): 5,940 — DShield source addresses located in this country.
+- Germany (DE): 5,267 — DShield source addresses located in this country.
 **Malware families (from tags the feeds themselves published):**
 - QakBot: 4 indicators in the full parse.
 - Emotet: 1 indicators in the full parse.
@@ -46,20 +46,20 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - AS3563 (PILOT-ASN, country US): 1 listings or indicators.
 - AS5060 (DE-KAT, country NL): 1 listings or indicators.
 - AS5061 (DRH-RND, country NL): 1 listings or indicators.
-**Local triage severity on parsed events:** high 1,765, medium 319, low 81. See the method section for how these labels are assigned.
+**Local triage severity on parsed events:** high 1,768, medium 319, low 81. See the method section for how these labels are assigned.
 **Recent CISA Known Exploited Vulnerabilities (catalog dates, not exploit timestamps):**
+- CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability (Barracuda Networks Email Security Gateway (ESG)), added 2026-12-17, ransomware campaign use: Unknown.
+- CVE-2026-154269: Drupal Core Missing Authorization Vulnerability (Drupal Core), added 2026-12-17, ransomware campaign use: Unknown.
+- CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (Ping Identity PingAM), added 2026-12-17, ransomware campaign use: Unknown.
 - CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability (Apple Multiple Products), added 2026-12-16, ransomware campaign use: Unknown.
 - CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability (Apple Multiple Products), added 2026-12-16, ransomware campaign use: Unknown.
 - CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability (Google Chromium), added 2026-12-16, ransomware campaign use: Unknown.
 - CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (SAP NetWeaver AS ABAP and ABAP Platform), added 2026-12-16, ransomware campaign use: Unknown.
 - CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability (Vercel Next.js), added 2026-12-16, ransomware campaign use: Unknown.
-- CVE-2026-86934: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability (Claris FileMaker Server), added 2026-12-16, ransomware campaign use: Unknown.
-- CVE-2026-58072: Veeam Service Provider Console Path Traversal Vulnerability (Veeam Service Provider Console), added 2026-12-16, ransomware campaign use: Unknown.
-- CVE-2026-58073: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (Veeam Service Provider Console), added 2026-12-16, ransomware campaign use: Unknown.
 
 ## Recommended actions
 
-1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2022-32793, CVE-2022-26771, CVE-2024-3157, CVE-2026-120017, CVE-2025-29927, CVE-2026-86934). Confirm exposure against local inventory before treating a CVE as relevant.
+1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-151754, CVE-2026-154269, CVE-2026-133146, CVE-2022-32793, CVE-2022-26771, CVE-2024-3157). Confirm exposure against local inventory before treating a CVE as relevant.
 2. Block Feodo Tracker C2 addresses at the perimeter and review outbound traffic to those hosts. The Feodo country field is the location of the C2 address, not a victim country.
 3. Apply Spamhaus DROP and ASN-DROP listings only under Spamhaus terms, and only as a network-control input. Do not republish the raw lists.
 4. Hunt in local telemetry for the malware families that appear most often in this cache: QakBot, Emotet. Family names are the ones the feeds published.
