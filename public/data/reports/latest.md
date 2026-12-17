@@ -1,15 +1,15 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-17T03:33:37Z (rule-based analyst).
-- Snapshot generated: 2026-12-17T03:33:28Z.
+- Report generated: 2026-12-17T10:36:38Z (rule-based analyst).
+- Snapshot generated: 2026-12-17T10:36:29Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-17T03:33:28Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,752 Spamhaus DROP networks; 503 ASN-DROP listings; 196,814 DShield source addresses (630,778,472 sensor reports, about the last 30 days); 1,850 CISA KEV catalog entries.
-The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (48,696 source addresses), People's Republic of China (29,387 source addresses), Russia (8,879 source addresses), Canada (6,634 source addresses), Pakistan (6,111 source addresses).
+WorldShield SOC refreshed its public-feed cache at 2026-12-17T10:36:29Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,752 Spamhaus DROP networks; 503 ASN-DROP listings; 197,105 DShield source addresses (637,904,327 sensor reports, about the last 30 days); 1,850 CISA KEV catalog entries.
+The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (48,801 source addresses), People's Republic of China (29,399 source addresses), Russia (8,894 source addresses), Canada (6,652 source addresses), Pakistan (6,119 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
 The newest CISA KEV entry in this cache is CVE-2022-32793 (Apple Multiple Products Out-of-Bounds Write Vulnerability), added 2026-12-16.
 Feeds that did not return usable data in this run: abuse.ch URLhaus, abuse.ch ThreatFox. Treat those panels as stale.
@@ -24,14 +24,14 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 ## Top threats
 
 **Source countries (DShield source addresses, about 30 days of sensor reports):**
-- United States of America (US): 48,696 — DShield source addresses located in this country.
-- People's Republic of China (CN): 29,387 — DShield source addresses located in this country.
-- Russia (RU): 8,879 — DShield source addresses located in this country.
-- Canada (CA): 6,634 — DShield source addresses located in this country.
-- Pakistan (PK): 6,111 — DShield source addresses located in this country.
-- Brazil (BR): 6,056 — DShield source addresses located in this country.
-- United Kingdom (GB): 5,952 — DShield source addresses located in this country.
-- Germany (DE): 5,277 — DShield source addresses located in this country.
+- United States of America (US): 48,801 — DShield source addresses located in this country.
+- People's Republic of China (CN): 29,399 — DShield source addresses located in this country.
+- Russia (RU): 8,894 — DShield source addresses located in this country.
+- Canada (CA): 6,652 — DShield source addresses located in this country.
+- Pakistan (PK): 6,119 — DShield source addresses located in this country.
+- Brazil (BR): 6,061 — DShield source addresses located in this country.
+- United Kingdom (GB): 5,949 — DShield source addresses located in this country.
+- Germany (DE): 5,298 — DShield source addresses located in this country.
 **Malware families (from tags the feeds themselves published):**
 - QakBot: 4 indicators in the full parse.
 - Emotet: 1 indicators in the full parse.
@@ -42,7 +42,7 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - AS245 (PRC-AS, country US): 1 listings or indicators.
 - AS2601 (RADIOLINK-AS, country UA): 1 listings or indicators.
 - AS2702 (INTERSERVE, country US): 1 listings or indicators.
-- AS3507 (IPSWAT_TEAM, country US): 1 listings or indicators.
+- AS3507 (IPSWAT, country US): 1 listings or indicators.
 - AS3563 (PILOT-ASN, country US): 1 listings or indicators.
 - AS5060 (DE-KAT, country NL): 1 listings or indicators.
 - AS5061 (DRH-RND, country NL): 1 listings or indicators.
