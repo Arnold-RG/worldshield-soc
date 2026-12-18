@@ -1,17 +1,17 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-18T18:08:35Z (rule-based analyst).
-- Snapshot generated: 2026-12-18T18:08:28Z.
+- Report generated: 2026-12-18T22:01:23Z (rule-based analyst).
+- Snapshot generated: 2026-12-18T22:01:11Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-18T18:08:28Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,763 Spamhaus DROP networks; 503 ASN-DROP listings; 196,445 DShield source addresses (620,019,401 sensor reports, about the last 30 days); 1,853 CISA KEV catalog entries.
-The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (48,618 source addresses), People's Republic of China (29,370 source addresses), Russia (8,864 source addresses), Canada (6,633 source addresses), Pakistan (6,110 source addresses).
+WorldShield SOC refreshed its public-feed cache at 2026-12-18T22:01:11Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,763 Spamhaus DROP networks; 503 ASN-DROP listings; 200,275 DShield source addresses (652,605,464 sensor reports, about the last 30 days); 1,861 CISA KEV catalog entries.
+The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (49,558 source addresses), People's Republic of China (29,842 source addresses), Russia (9,000 source addresses), Canada (6,979 source addresses), Pakistan (6,149 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
-The newest CISA KEV entry in this cache is CVE-2026-151754 (Barracuda Email Security Gateway OS Command Injection Vulnerability), added 2026-12-17.
+The newest CISA KEV entry in this cache is CVE-2026-152070 (Acronis Backup Improper Authorization Vulnerability), added 2026-12-18.
 Feeds that did not return usable data in this run: abuse.ch URLhaus, abuse.ch ThreatFox. Treat those panels as stale.
 No fetched feed publishes a victim or target country, so this report does not rank target countries or draw attack paths.
 
@@ -24,14 +24,14 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 ## Top threats
 
 **Source countries (DShield source addresses, about 30 days of sensor reports):**
-- United States of America (US): 48,618 — DShield source addresses located in this country.
-- People's Republic of China (CN): 29,370 — DShield source addresses located in this country.
-- Russia (RU): 8,864 — DShield source addresses located in this country.
-- Canada (CA): 6,633 — DShield source addresses located in this country.
-- Pakistan (PK): 6,110 — DShield source addresses located in this country.
-- Brazil (BR): 6,050 — DShield source addresses located in this country.
-- United Kingdom (GB): 5,938 — DShield source addresses located in this country.
-- Germany (DE): 5,266 — DShield source addresses located in this country.
+- United States of America (US): 49,558 — DShield source addresses located in this country.
+- People's Republic of China (CN): 29,842 — DShield source addresses located in this country.
+- Russia (RU): 9,000 — DShield source addresses located in this country.
+- Canada (CA): 6,979 — DShield source addresses located in this country.
+- Pakistan (PK): 6,149 — DShield source addresses located in this country.
+- Brazil (BR): 6,128 — DShield source addresses located in this country.
+- United Kingdom (GB): 6,017 — DShield source addresses located in this country.
+- Germany (DE): 5,453 — DShield source addresses located in this country.
 **Malware families (from tags the feeds themselves published):**
 - QakBot: 4 indicators in the full parse.
 - Emotet: 1 indicators in the full parse.
@@ -48,18 +48,18 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - AS5061 (DRH-RND, country NL): 1 listings or indicators.
 **Local triage severity on parsed events:** high 1,768, medium 319, low 81. See the method section for how these labels are assigned.
 **Recent CISA Known Exploited Vulnerabilities (catalog dates, not exploit timestamps):**
-- CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability (Barracuda Networks Email Security Gateway (ESG)), added 2026-12-17, ransomware campaign use: Unknown.
-- CVE-2026-154269: Drupal Core Missing Authorization Vulnerability (Drupal Core), added 2026-12-17, ransomware campaign use: Unknown.
-- CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (Ping Identity PingAM), added 2026-12-17, ransomware campaign use: Unknown.
-- CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability (Apple Multiple Products), added 2026-12-16, ransomware campaign use: Unknown.
-- CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability (Apple Multiple Products), added 2026-12-16, ransomware campaign use: Unknown.
-- CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability (Google Chromium), added 2026-12-16, ransomware campaign use: Unknown.
-- CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (SAP NetWeaver AS ABAP and ABAP Platform), added 2026-12-16, ransomware campaign use: Unknown.
-- CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability (Vercel Next.js), added 2026-12-16, ransomware campaign use: Unknown.
+- CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability (Acronis Acronis Backup), added 2026-12-18, ransomware campaign use: Unknown.
+- CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability (Acronis Acronis Backup), added 2026-12-18, ransomware campaign use: Unknown.
+- CVE-2026-146888: Mitel MiCollab OS Command Injection Vulnerability (Mitel MiCollab), added 2026-12-18, ransomware campaign use: Unknown.
+- CVE-2026-146879: Mitel MiCollab Use of Hard-coded Credentials Vulnerability (Mitel MiCollab), added 2026-12-18, ransomware campaign use: Unknown.
+- CVE-2026-146868: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability (Mitel MiCollab and MiVoice), added 2026-12-18, ransomware campaign use: Unknown.
+- CVE-2026-146859: Mitel MiCollab OS Command Injection Vulnerability (Mitel MiCollab), added 2026-12-18, ransomware campaign use: Unknown.
+- CVE-2026-146857: Mitel MiCollab SQL Injection Vulnerability (Mitel MiCollab), added 2026-12-18, ransomware campaign use: Unknown.
+- CVE-2026-155117: Mitel MiCollab Untrusted Search Path Vulnerability (Mitel MiCollab), added 2026-12-18, ransomware campaign use: Unknown.
 
 ## Recommended actions
 
-1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-151754, CVE-2026-154269, CVE-2026-133146, CVE-2022-32793, CVE-2022-26771, CVE-2024-3157). Confirm exposure against local inventory before treating a CVE as relevant.
+1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-152070, CVE-2026-152079, CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859). Confirm exposure against local inventory before treating a CVE as relevant.
 2. Block Feodo Tracker C2 addresses at the perimeter and review outbound traffic to those hosts. The Feodo country field is the location of the C2 address, not a victim country.
 3. Apply Spamhaus DROP and ASN-DROP listings only under Spamhaus terms, and only as a network-control input. Do not republish the raw lists.
 4. Hunt in local telemetry for the malware families that appear most often in this cache: QakBot, Emotet. Family names are the ones the feeds published.
