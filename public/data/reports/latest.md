@@ -1,13 +1,13 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-21T19:00:10Z (rule-based analyst).
-- Snapshot generated: 2026-12-21T18:59:59Z.
+- Report generated: 2026-12-22T01:28:03Z (rule-based analyst).
+- Snapshot generated: 2026-12-22T01:27:54Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-21T18:59:59Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+WorldShield SOC refreshed its public-feed cache at 2026-12-22T01:27:54Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
 The parse includes 5 Feodo Tracker C2 addresses; 1,766 Spamhaus DROP networks; 507 ASN-DROP listings; 196,308 DShield source addresses (582,403,825 sensor reports, about the last 30 days); 1,861 CISA KEV catalog entries.
 The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (48,577 source addresses), People's Republic of China (29,367 source addresses), Russia (8,844 source addresses), Canada (6,626 source addresses), Pakistan (6,107 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
