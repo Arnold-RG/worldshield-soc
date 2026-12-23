@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-23T07:55:27Z",
+  "generated_at": "2026-12-23T15:48:43Z",
   "label": "Near-real-time cached threat activity from public feeds",
   "cache_note": "This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.",
   "simulated": false,
@@ -18,7 +18,7 @@
       "licence_url": "https://urlhaus.abuse.ch/api/",
       "role_note": "Recent malware URLs. A mapped country is the DB-IP country of an IP literal in the URL, not a victim.",
       "last_updated": null,
-      "fetched_at": "2026-12-23T07:55:27Z",
+      "fetched_at": "2026-12-23T15:48:43Z",
       "ok": false,
       "error": "HTTPError: HTTP Error 410: Gone URLhaus now requires a free Auth-Key from https://auth.abuse.ch/. Set ABUSECH_AUTH_KEY to enable this feed. No key is committed.",
       "parsed_count": 0,
@@ -35,7 +35,7 @@
       "licence_url": "https://threatfox.abuse.ch/api/",
       "role_note": "Recent indicators. A mapped country is the DB-IP country of an IP literal in the indicator, not a victim.",
       "last_updated": null,
-      "fetched_at": "2026-12-23T07:55:27Z",
+      "fetched_at": "2026-12-23T15:48:43Z",
       "ok": false,
       "error": "HTTPError: HTTP Error 410: Gone ThreatFox now requires a free Auth-Key from https://auth.abuse.ch/. Set ABUSECH_AUTH_KEY to enable this feed. No key is committed.",
       "parsed_count": 0,
@@ -52,7 +52,7 @@
       "licence_url": "https://feodotracker.abuse.ch/blocklist/",
       "role_note": "Botnet C2 addresses. The country is the one Feodo publishes for that address, not a victim country.",
       "last_updated": "2026-03-04T14:28:39Z",
-      "fetched_at": "2026-12-23T07:55:27Z",
+      "fetched_at": "2026-12-23T15:48:43Z",
       "ok": true,
       "error": null,
       "parsed_count": 5,
@@ -69,8 +69,8 @@
       "licence": "Use only under the Spamhaus DROP terms. This cache attributes Spamhaus and does not resell the lists.",
       "licence_url": "https://www.spamhaus.org/drop/",
       "role_note": "Listed networks. Country is the DB-IP country of the network address, not a victim country. The file has one last-modified time, not a timestamp per network, so these rows are left out of the 24 hour chart.",
-      "last_updated": "2026-12-23T07:26:44Z",
-      "fetched_at": "2026-12-23T07:55:27Z",
+      "last_updated": "2026-12-23T14:56:44Z",
+      "fetched_at": "2026-12-23T15:48:43Z",
       "ok": true,
       "error": null,
       "parsed_count": 1769,
@@ -89,7 +89,7 @@
       "licence_url": "https://isc.sans.edu/api/",
       "role_note": "Source addresses reported to DShield sensors, grouped by the country of the source. The target number in the API is a destination-address count, not a target country. SANS describes the country table as about the last 30 days and does not stamp each row. SANS ISC InfoCon at fetch time: green.",
       "last_updated": null,
-      "fetched_at": "2026-12-23T07:55:27Z",
+      "fetched_at": "2026-12-23T15:48:43Z",
       "ok": true,
       "error": null,
       "parsed_count": 309,
@@ -106,7 +106,7 @@
       "licence_url": "https://sslbl.abuse.ch/blacklist/",
       "role_note": "IP addresses associated with malicious SSL certificates. A mapped country is the DB-IP country of the address, not a victim. The publisher marked this list deprecated in January 2025; an empty parse is reported honestly.",
       "last_updated": "2025-01-03T11:30:00Z",
-      "fetched_at": "2026-12-23T07:55:27Z",
+      "fetched_at": "2026-12-23T15:48:43Z",
       "ok": true,
       "error": null,
       "parsed_count": 0,
@@ -122,8 +122,8 @@
       "licence": "Use only under the Spamhaus DROP terms. This cache attributes Spamhaus and does not resell the lists.",
       "licence_url": "https://www.spamhaus.org/drop/",
       "role_note": "Autonomous systems listed by Spamhaus ASN-DROP. These are network listings, not attack paths, and are not drawn as globe arcs.",
-      "last_updated": "2026-12-23T07:26:44Z",
-      "fetched_at": "2026-12-23T07:55:27Z",
+      "last_updated": "2026-12-23T15:26:44Z",
+      "fetched_at": "2026-12-23T15:48:43Z",
       "ok": true,
       "error": null,
       "parsed_count": 507,
@@ -140,7 +140,7 @@
       "licence_url": "https://openphish.com/",
       "role_note": "Phishing URLs. A mapped country is the DB-IP country of an IP literal in the URL, not a victim. The file has no per-row timestamp, so these rows are left out of the 24 hour chart.",
       "last_updated": null,
-      "fetched_at": "2026-12-23T07:55:27Z",
+      "fetched_at": "2026-12-23T15:48:43Z",
       "ok": true,
       "error": null,
       "parsed_count": 300,
@@ -157,7 +157,7 @@
       "licence_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "role_note": "Vulnerabilities CISA lists as known to be exploited. They are not placed on the globe.",
       "last_updated": "2026-12-22T17:44:22Z",
-      "fetched_at": "2026-12-23T07:55:27Z",
+      "fetched_at": "2026-12-23T15:48:43Z",
       "ok": true,
       "error": null,
       "parsed_count": 1863,
@@ -183,8 +183,8 @@
     "sslbl": 0,
     "asndrop": 507,
     "openphish": 300,
-    "dshield_source_addresses": 178392,
-    "dshield_source_reports": 594882853,
+    "dshield_source_addresses": 178260,
+    "dshield_source_reports": 579728790,
     "countries": 203,
     "kev": 1863,
     "kev_listed": 30,
@@ -202,9 +202,9 @@
       "name": "United States of America",
       "lat": 39.538,
       "lon": -97.483,
-      "source_addresses": 44003,
-      "source_reports": 217246725,
-      "persistence_days": 298.9758,
+      "source_addresses": 43952,
+      "source_reports": 204771345,
+      "persistence_days": 299.2788,
       "host_observations": 679,
       "by_feed": {
         "feodo": {
@@ -214,8 +214,8 @@
           "observations": 676
         },
         "dshield": {
-          "source_addresses": 44003,
-          "source_reports": 217246725,
+          "source_addresses": 43952,
+          "source_reports": 204771345,
           "observations": 0
         }
       },
@@ -232,17 +232,17 @@
       "name": "People's Republic of China",
       "lat": 32.498,
       "lon": 106.337,
-      "source_addresses": 27137,
-      "source_reports": 12200798,
-      "persistence_days": 331.7615,
+      "source_addresses": 27123,
+      "source_reports": 11767245,
+      "persistence_days": 331.9307,
       "host_observations": 101,
       "by_feed": {
         "spamhaus": {
           "observations": 101
         },
         "dshield": {
-          "source_addresses": 27137,
-          "source_reports": 12200798,
+          "source_addresses": 27123,
+          "source_reports": 11767245,
           "observations": 0
         }
       },
@@ -257,17 +257,17 @@
       "name": "Russia",
       "lat": 58.249,
       "lon": 44.686,
-      "source_addresses": 7883,
-      "source_reports": 10641870,
-      "persistence_days": 194.0491,
+      "source_addresses": 7875,
+      "source_reports": 11115138,
+      "persistence_days": 194.2309,
       "host_observations": 43,
       "by_feed": {
         "spamhaus": {
           "observations": 43
         },
         "dshield": {
-          "source_addresses": 7883,
-          "source_reports": 10641870,
+          "source_addresses": 7875,
+          "source_reports": 11115138,
           "observations": 0
         }
       },
@@ -282,17 +282,17 @@
       "name": "Canada",
       "lat": 60.324,
       "lon": -101.911,
-      "source_addresses": 5971,
-      "source_reports": 41712276,
-      "persistence_days": 193.5123,
+      "source_addresses": 5967,
+      "source_reports": 40648713,
+      "persistence_days": 193.568,
       "host_observations": 89,
       "by_feed": {
         "spamhaus": {
           "observations": 89
         },
         "dshield": {
-          "source_addresses": 5971,
-          "source_reports": 41712276,
+          "source_addresses": 5967,
+          "source_reports": 40648713,
           "observations": 0
         }
       },
@@ -307,8 +307,8 @@
       "lat": 54.403,
       "lon": -2.116,
       "source_addresses": 5718,
-      "source_reports": 32405769,
-      "persistence_days": 462.7786,
+      "source_reports": 32723585,
+      "persistence_days": 462.7779,
       "host_observations": 108,
       "by_feed": {
         "feodo": {
@@ -319,7 +319,7 @@
         },
         "dshield": {
           "source_addresses": 5718,
-          "source_reports": 32405769,
+          "source_reports": 32723585,
           "observations": 0
         }
       },
@@ -335,17 +335,17 @@
       "name": "Brazil",
       "lat": -12.099,
       "lon": -49.559,
-      "source_addresses": 5635,
-      "source_reports": 4926916,
-      "persistence_days": 128.772,
+      "source_addresses": 5633,
+      "source_reports": 4916011,
+      "persistence_days": 128.8163,
       "host_observations": 6,
       "by_feed": {
         "spamhaus": {
           "observations": 6
         },
         "dshield": {
-          "source_addresses": 5635,
-          "source_reports": 4926916,
+          "source_addresses": 5633,
+          "source_reports": 4916011,
           "observations": 0
         }
       },
@@ -360,17 +360,17 @@
       "name": "Pakistan",
       "lat": 29.328,
       "lon": 68.546,
-      "source_addresses": 5574,
-      "source_reports": 5525518,
-      "persistence_days": 177.7747,
+      "source_addresses": 5569,
+      "source_reports": 5642791,
+      "persistence_days": 177.9108,
       "host_observations": 7,
       "by_feed": {
         "spamhaus": {
           "observations": 7
         },
         "dshield": {
-          "source_addresses": 5574,
-          "source_reports": 5525518,
+          "source_addresses": 5569,
+          "source_reports": 5642791,
           "observations": 0
         }
       },
@@ -385,17 +385,17 @@
       "name": "Germany",
       "lat": 50.962,
       "lon": 9.678,
-      "source_addresses": 4941,
-      "source_reports": 23283439,
-      "persistence_days": 243.0599,
+      "source_addresses": 4933,
+      "source_reports": 23357803,
+      "persistence_days": 243.4121,
       "host_observations": 62,
       "by_feed": {
         "spamhaus": {
           "observations": 62
         },
         "dshield": {
-          "source_addresses": 4941,
-          "source_reports": 23283439,
+          "source_addresses": 4933,
+          "source_reports": 23357803,
           "observations": 0
         }
       },
@@ -435,17 +435,17 @@
       "name": "Netherlands",
       "lat": 52.422,
       "lon": 5.611,
-      "source_addresses": 4196,
-      "source_reports": 37703131,
-      "persistence_days": 264.7686,
+      "source_addresses": 4191,
+      "source_reports": 37069513,
+      "persistence_days": 265.0375,
       "host_observations": 80,
       "by_feed": {
         "spamhaus": {
           "observations": 80
         },
         "dshield": {
-          "source_addresses": 4196,
-          "source_reports": 37703131,
+          "source_addresses": 4191,
+          "source_reports": 37069513,
           "observations": 0
         }
       },
@@ -462,7 +462,7 @@
       "lon": 79.358,
       "source_addresses": 3973,
       "source_reports": 2931589,
-      "persistence_days": 234.1337,
+      "persistence_days": 234.1331,
       "host_observations": 28,
       "by_feed": {
         "spamhaus": {
@@ -487,7 +487,7 @@
       "lon": -64.173,
       "source_addresses": 3399,
       "source_reports": 367100,
-      "persistence_days": 124.1445,
+      "persistence_days": 124.1439,
       "host_observations": 2,
       "by_feed": {
         "spamhaus": {
@@ -510,17 +510,17 @@
       "name": "France",
       "lat": 46.696,
       "lon": 2.552,
-      "source_addresses": 3311,
-      "source_reports": 45090455,
-      "persistence_days": 232.4715,
+      "source_addresses": 3307,
+      "source_reports": 44892877,
+      "persistence_days": 232.6901,
       "host_observations": 26,
       "by_feed": {
         "spamhaus": {
           "observations": 26
         },
         "dshield": {
-          "source_addresses": 3311,
-          "source_reports": 45090455,
+          "source_addresses": 3307,
+          "source_reports": 44892877,
           "observations": 0
         }
       },
@@ -560,9 +560,9 @@
       "name": "Japan",
       "lat": 36.143,
       "lon": 138.442,
-      "source_addresses": 2365,
-      "source_reports": 4306933,
-      "persistence_days": 196.3146,
+      "source_addresses": 2363,
+      "source_reports": 4278613,
+      "persistence_days": 196.4706,
       "host_observations": 96,
       "by_feed": {
         "feodo": {
@@ -572,8 +572,8 @@
           "observations": 95
         },
         "dshield": {
-          "source_addresses": 2365,
-          "source_reports": 4306933,
+          "source_addresses": 2363,
+          "source_reports": 4278613,
           "observations": 0
         }
       },
@@ -589,17 +589,17 @@
       "name": "Singapore",
       "lat": 1.367,
       "lon": 103.817,
-      "source_addresses": 2298,
-      "source_reports": 10395612,
-      "persistence_days": 216.3064,
+      "source_addresses": 2297,
+      "source_reports": 10336085,
+      "persistence_days": 216.4014,
       "host_observations": 10,
       "by_feed": {
         "spamhaus": {
           "observations": 10
         },
         "dshield": {
-          "source_addresses": 2298,
-          "source_reports": 10395612,
+          "source_addresses": 2297,
+          "source_reports": 10336085,
           "observations": 0
         }
       },
@@ -614,17 +614,17 @@
       "name": "Hong Kong",
       "lat": 22.449,
       "lon": 114.098,
-      "source_addresses": 2011,
-      "source_reports": 6787287,
-      "persistence_days": 291.1064,
+      "source_addresses": 2010,
+      "source_reports": 6779188,
+      "persistence_days": 291.2498,
       "host_observations": 102,
       "by_feed": {
         "spamhaus": {
           "observations": 102
         },
         "dshield": {
-          "source_addresses": 2011,
-          "source_reports": 6787287,
+          "source_addresses": 2010,
+          "source_reports": 6779188,
           "observations": 0
         }
       },
@@ -640,7 +640,7 @@
       "lat": -0.954,
       "lon": 101.893,
       "source_addresses": 1928,
-      "source_reports": 2429283,
+      "source_reports": 2434496,
       "persistence_days": 226.3335,
       "host_observations": 10,
       "by_feed": {
@@ -649,7 +649,7 @@
         },
         "dshield": {
           "source_addresses": 1928,
-          "source_reports": 2429283,
+          "source_reports": 2434496,
           "observations": 0
         }
       },
@@ -684,17 +684,17 @@
       "name": "Taiwan",
       "lat": 23.652,
       "lon": 120.868,
-      "source_addresses": 1752,
-      "source_reports": 1006782,
-      "persistence_days": 196.7197,
+      "source_addresses": 1751,
+      "source_reports": 987727,
+      "persistence_days": 196.8281,
       "host_observations": 6,
       "by_feed": {
         "spamhaus": {
           "observations": 6
         },
         "dshield": {
-          "source_addresses": 1752,
-          "source_reports": 1006782,
+          "source_addresses": 1751,
+          "source_reports": 987727,
           "observations": 0
         }
       },
@@ -708,17 +708,17 @@
       "name": "Switzerland",
       "lat": 46.719,
       "lon": 7.464,
-      "source_addresses": 1468,
-      "source_reports": 7476473,
-      "persistence_days": 293.4946,
+      "source_addresses": 1467,
+      "source_reports": 7245172,
+      "persistence_days": 293.6599,
       "host_observations": 8,
       "by_feed": {
         "spamhaus": {
           "observations": 8
         },
         "dshield": {
-          "source_addresses": 1468,
-          "source_reports": 7476473,
+          "source_addresses": 1467,
+          "source_reports": 7245172,
           "observations": 0
         }
       },
@@ -732,17 +732,17 @@
       "name": "Vietnam",
       "lat": 21.715,
       "lon": 105.387,
-      "source_addresses": 1445,
-      "source_reports": 3511599,
-      "persistence_days": 291.7875,
+      "source_addresses": 1444,
+      "source_reports": 3542852,
+      "persistence_days": 291.9868,
       "host_observations": 9,
       "by_feed": {
         "spamhaus": {
           "observations": 9
         },
         "dshield": {
-          "source_addresses": 1445,
-          "source_reports": 3511599,
+          "source_addresses": 1444,
+          "source_reports": 3542852,
           "observations": 0
         }
       },
@@ -757,17 +757,17 @@
       "name": "Mexico",
       "lat": 23.92,
       "lon": -102.289,
-      "source_addresses": 1398,
-      "source_reports": 584297,
-      "persistence_days": 137.8069,
+      "source_addresses": 1397,
+      "source_reports": 495807,
+      "persistence_days": 137.8898,
       "host_observations": 10,
       "by_feed": {
         "spamhaus": {
           "observations": 10
         },
         "dshield": {
-          "source_addresses": 1398,
-          "source_reports": 584297,
+          "source_addresses": 1397,
+          "source_reports": 495807,
           "observations": 0
         }
       },
@@ -781,17 +781,17 @@
       "name": "Sweden",
       "lat": 65.859,
       "lon": 19.017,
-      "source_addresses": 1303,
-      "source_reports": 2340986,
-      "persistence_days": 245.2579,
+      "source_addresses": 1301,
+      "source_reports": 2155250,
+      "persistence_days": 245.5834,
       "host_observations": 2,
       "by_feed": {
         "spamhaus": {
           "observations": 2
         },
         "dshield": {
-          "source_addresses": 1303,
-          "source_reports": 2340986,
+          "source_addresses": 1301,
+          "source_reports": 2155250,
           "observations": 0
         }
       },
@@ -855,8 +855,8 @@
       "lat": 2.529,
       "lon": 113.837,
       "source_addresses": 1191,
-      "source_reports": 975956,
-      "persistence_days": 294.3636,
+      "source_reports": 762108,
+      "persistence_days": 294.3619,
       "host_observations": 19,
       "by_feed": {
         "spamhaus": {
@@ -864,7 +864,7 @@
         },
         "dshield": {
           "source_addresses": 1191,
-          "source_reports": 975956,
+          "source_reports": 762108,
           "observations": 0
         }
       },
@@ -927,17 +927,17 @@
       "name": "Spain",
       "lat": 40.091,
       "lon": -3.465,
-      "source_addresses": 978,
-      "source_reports": 648106,
-      "persistence_days": 186.4223,
+      "source_addresses": 975,
+      "source_reports": 579928,
+      "persistence_days": 186.96,
       "host_observations": 12,
       "by_feed": {
         "spamhaus": {
           "observations": 12
         },
         "dshield": {
-          "source_addresses": 978,
-          "source_reports": 648106,
+          "source_addresses": 975,
+          "source_reports": 579928,
           "observations": 0
         }
       },
@@ -977,17 +977,17 @@
       "name": "Bulgaria",
       "lat": 42.509,
       "lon": 25.157,
-      "source_addresses": 958,
-      "source_reports": 62016058,
-      "persistence_days": 134.8935,
+      "source_addresses": 954,
+      "source_reports": 61736269,
+      "persistence_days": 135.2883,
       "host_observations": 8,
       "by_feed": {
         "spamhaus": {
           "observations": 8
         },
         "dshield": {
-          "source_addresses": 958,
-          "source_reports": 62016058,
+          "source_addresses": 954,
+          "source_reports": 61736269,
           "observations": 0
         }
       },
@@ -1046,17 +1046,17 @@
       "name": "Italy",
       "lat": 44.732,
       "lon": 11.077,
-      "source_addresses": 836,
-      "source_reports": 1688190,
-      "persistence_days": 233.9151,
+      "source_addresses": 835,
+      "source_reports": 1552787,
+      "persistence_days": 234.1641,
       "host_observations": 4,
       "by_feed": {
         "spamhaus": {
           "observations": 4
         },
         "dshield": {
-          "source_addresses": 836,
-          "source_reports": 1688190,
+          "source_addresses": 835,
+          "source_reports": 1552787,
           "observations": 0
         }
       },
@@ -1121,17 +1121,17 @@
       "name": "Iran",
       "lat": 32.166,
       "lon": 54.931,
-      "source_addresses": 773,
-      "source_reports": 1724126,
-      "persistence_days": 90.7594,
+      "source_addresses": 768,
+      "source_reports": 1540812,
+      "persistence_days": 91.2669,
       "host_observations": 6,
       "by_feed": {
         "spamhaus": {
           "observations": 6
         },
         "dshield": {
-          "source_addresses": 773,
-          "source_reports": 1724126,
+          "source_addresses": 768,
+          "source_reports": 1540812,
           "observations": 0
         }
       },
@@ -1166,17 +1166,17 @@
       "name": "Poland",
       "lat": 51.99,
       "lon": 19.49,
-      "source_addresses": 711,
-      "source_reports": 814356,
-      "persistence_days": 142.9086,
+      "source_addresses": 709,
+      "source_reports": 797775,
+      "persistence_days": 143.3075,
       "host_observations": 16,
       "by_feed": {
         "spamhaus": {
           "observations": 16
         },
         "dshield": {
-          "source_addresses": 711,
-          "source_reports": 814356,
+          "source_addresses": 709,
+          "source_reports": 797775,
           "observations": 0
         }
       },
@@ -1191,8 +1191,8 @@
       "lat": 11.198,
       "lon": 122.465,
       "source_addresses": 679,
-      "source_reports": 1227494,
-      "persistence_days": 280.9691,
+      "source_reports": 1217686,
+      "persistence_days": 280.9661,
       "host_observations": 1,
       "by_feed": {
         "spamhaus": {
@@ -1200,7 +1200,7 @@
         },
         "dshield": {
           "source_addresses": 679,
-          "source_reports": 1227494,
+          "source_reports": 1217686,
           "observations": 0
         }
       },
@@ -1259,7 +1259,7 @@
       "lat": 23.466,
       "lon": 54.547,
       "source_addresses": 555,
-      "source_reports": 3294849,
+      "source_reports": 3358957,
       "persistence_days": 160.1802,
       "host_observations": 2,
       "by_feed": {
@@ -1268,7 +1268,7 @@
         },
         "dshield": {
           "source_addresses": 555,
-          "source_reports": 3294849,
+          "source_reports": 3358957,
           "observations": 0
         }
       },
@@ -1351,17 +1351,17 @@
       "name": "Kazakhstan",
       "lat": 49.054,
       "lon": 68.686,
-      "source_addresses": 446,
-      "source_reports": 3862368,
-      "persistence_days": 249.6233,
+      "source_addresses": 444,
+      "source_reports": 4037731,
+      "persistence_days": 250.5,
       "host_observations": 3,
       "by_feed": {
         "spamhaus": {
           "observations": 3
         },
         "dshield": {
-          "source_addresses": 446,
-          "source_reports": 3862368,
+          "source_addresses": 444,
+          "source_reports": 4037731,
           "observations": 0
         }
       },
@@ -1376,17 +1376,17 @@
       "name": "Romania",
       "lat": 45.733,
       "lon": 24.973,
-      "source_addresses": 442,
-      "source_reports": 5061288,
-      "persistence_days": 208.2398,
+      "source_addresses": 441,
+      "source_reports": 4931990,
+      "persistence_days": 208.644,
       "host_observations": 20,
       "by_feed": {
         "spamhaus": {
           "observations": 20
         },
         "dshield": {
-          "source_addresses": 442,
-          "source_reports": 5061288,
+          "source_addresses": 441,
+          "source_reports": 4931990,
           "observations": 0
         }
       },
@@ -1485,17 +1485,17 @@
       "name": "Czech Republic",
       "lat": 49.882,
       "lon": 15.378,
-      "source_addresses": 333,
-      "source_reports": 459541,
-      "persistence_days": 176.5465,
+      "source_addresses": 332,
+      "source_reports": 442339,
+      "persistence_days": 177.0271,
       "host_observations": 2,
       "by_feed": {
         "spamhaus": {
           "observations": 2
         },
         "dshield": {
-          "source_addresses": 333,
-          "source_reports": 459541,
+          "source_addresses": 332,
+          "source_reports": 442339,
           "observations": 0
         }
       },
@@ -1626,13 +1626,13 @@
       "lat": 55.967,
       "lon": 9.018,
       "source_addresses": 274,
-      "source_reports": 8196584,
+      "source_reports": 8217552,
       "persistence_days": 248.3175,
       "host_observations": 0,
       "by_feed": {
         "dshield": {
           "source_addresses": 274,
-          "source_reports": 8196584,
+          "source_reports": 8217552,
           "observations": 0
         }
       },
@@ -1666,17 +1666,17 @@
       "name": "Hungary",
       "lat": 47.087,
       "lon": 19.448,
-      "source_addresses": 266,
-      "source_reports": 123400,
-      "persistence_days": 142.5038,
+      "source_addresses": 265,
+      "source_reports": 112988,
+      "persistence_days": 143.034,
       "host_observations": 4,
       "by_feed": {
         "spamhaus": {
           "observations": 4
         },
         "dshield": {
-          "source_addresses": 266,
-          "source_reports": 123400,
+          "source_addresses": 265,
+          "source_reports": 112988,
           "observations": 0
         }
       },
@@ -1690,17 +1690,17 @@
       "name": "Norway",
       "lat": 61.357,
       "lon": 9.68,
-      "source_addresses": 260,
-      "source_reports": 556781,
-      "persistence_days": 268.6885,
+      "source_addresses": 259,
+      "source_reports": 525392,
+      "persistence_days": 269.5444,
       "host_observations": 1,
       "by_feed": {
         "spamhaus": {
           "observations": 1
         },
         "dshield": {
-          "source_addresses": 260,
-          "source_reports": 556781,
+          "source_addresses": 259,
+          "source_reports": 525392,
           "observations": 0
         }
       },
@@ -2189,7 +2189,7 @@
       "lon": -80.352,
       "source_addresses": 110,
       "source_reports": 1302911,
-      "persistence_days": 294.8,
+      "persistence_days": 294.7818,
       "host_observations": 0,
       "by_feed": {
         "dshield": {
@@ -2425,26 +2425,6 @@
       ]
     },
     {
-      "code": "OM",
-      "name": "Oman",
-      "lat": 22.12,
-      "lon": 57.337,
-      "source_addresses": 76,
-      "source_reports": 77423,
-      "persistence_days": 191.1447,
-      "host_observations": 0,
-      "by_feed": {
-        "dshield": {
-          "source_addresses": 76,
-          "source_reports": 77423,
-          "observations": 0
-        }
-      },
-      "types": [
-        "sensor-source"
-      ]
-    },
-    {
       "code": "PS",
       "name": "Palestine",
       "lat": 32.047,
@@ -2457,6 +2437,26 @@
         "dshield": {
           "source_addresses": 76,
           "source_reports": 4402,
+          "observations": 0
+        }
+      },
+      "types": [
+        "sensor-source"
+      ]
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "lat": 22.12,
+      "lon": 57.337,
+      "source_addresses": 75,
+      "source_reports": 3401,
+      "persistence_days": 193.5867,
+      "host_observations": 0,
+      "by_feed": {
+        "dshield": {
+          "source_addresses": 75,
+          "source_reports": 3401,
           "observations": 0
         }
       },
@@ -2677,7 +2677,7 @@
       "lon": 57.566,
       "source_addresses": 54,
       "source_reports": 187001,
-      "persistence_days": 263.3704,
+      "persistence_days": 263.3333,
       "host_observations": 2,
       "by_feed": {
         "spamhaus": {
@@ -3386,6 +3386,26 @@
       ]
     },
     {
+      "code": "TM",
+      "name": "Turkmenistan",
+      "lat": 39.855,
+      "lon": 58.677,
+      "source_addresses": 11,
+      "source_reports": 638923,
+      "persistence_days": 228.3636,
+      "host_observations": 0,
+      "by_feed": {
+        "dshield": {
+          "source_addresses": 11,
+          "source_reports": 638923,
+          "observations": 0
+        }
+      },
+      "types": [
+        "sensor-source"
+      ]
+    },
+    {
       "code": "BJ",
       "name": "Benin",
       "lat": 10.325,
@@ -3502,26 +3522,6 @@
         "dshield": {
           "source_addresses": 10,
           "source_reports": 13164,
-          "observations": 0
-        }
-      },
-      "types": [
-        "sensor-source"
-      ]
-    },
-    {
-      "code": "TM",
-      "name": "Turkmenistan",
-      "lat": 39.855,
-      "lon": 58.677,
-      "source_addresses": 10,
-      "source_reports": 480651,
-      "persistence_days": 247.9,
-      "host_observations": 0,
-      "by_feed": {
-        "dshield": {
-          "source_addresses": 10,
-          "source_reports": 480651,
           "observations": 0
         }
       },
@@ -3884,13 +3884,13 @@
       "lat": 3.569,
       "lon": 45.192,
       "source_addresses": 7,
-      "source_reports": 484983,
-      "persistence_days": 99.0,
+      "source_reports": 497391,
+      "persistence_days": 98.7143,
       "host_observations": 0,
       "by_feed": {
         "dshield": {
           "source_addresses": 7,
-          "source_reports": 484983,
+          "source_reports": 497391,
           "observations": 0
         }
       },
@@ -4603,25 +4603,25 @@
     {
       "code": "US",
       "name": "United States of America",
-      "value": 44003,
+      "value": 43952,
       "metric": "DShield source addresses located in this country"
     },
     {
       "code": "CN",
       "name": "People's Republic of China",
-      "value": 27137,
+      "value": 27123,
       "metric": "DShield source addresses located in this country"
     },
     {
       "code": "RU",
       "name": "Russia",
-      "value": 7883,
+      "value": 7875,
       "metric": "DShield source addresses located in this country"
     },
     {
       "code": "CA",
       "name": "Canada",
-      "value": 5971,
+      "value": 5967,
       "metric": "DShield source addresses located in this country"
     },
     {
@@ -4633,19 +4633,19 @@
     {
       "code": "BR",
       "name": "Brazil",
-      "value": 5635,
+      "value": 5633,
       "metric": "DShield source addresses located in this country"
     },
     {
       "code": "PK",
       "name": "Pakistan",
-      "value": 5574,
+      "value": 5569,
       "metric": "DShield source addresses located in this country"
     },
     {
       "code": "DE",
       "name": "Germany",
-      "value": 4941,
+      "value": 4933,
       "metric": "DShield source addresses located in this country"
     },
     {
@@ -4657,7 +4657,7 @@
     {
       "code": "NL",
       "name": "Netherlands",
-      "value": 4196,
+      "value": 4191,
       "metric": "DShield source addresses located in this country"
     }
   ],
@@ -4833,7 +4833,7 @@
   ],
   "severity_note": "Severity is a local triage heuristic derived from published feed fields (for example ThreatFox confidence, Feodo C2 role, or CISA ransomware use). It is not a vendor-assigned score.",
   "timeline": {
-    "end": "2026-12-23T07:55:27Z",
+    "end": "2026-12-23T15:48:43Z",
     "hours": 24,
     "buckets": [
       0,
@@ -6959,7 +6959,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://www.verification-protection-center.vercel.app/",
+      "title": "https://reyyi58476jlmbnzcas.s3.us-east-2.amazonaws.com/gh8wafzm3hgrtw/en/index.html",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -6981,7 +6981,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://info-facebook.blogspot.com/",
+      "title": "https://site-58q8vydfd.godaddysites.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7003,7 +7003,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.dhlreggio.andrewebsite.it/",
+      "title": "https://www.roblox.com.et/games/120926508889714/eating-rocks-simulator?privateServerLinkCode=29776265187243320540779985243582",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7025,7 +7025,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://kraken.plat-forme.com/api/auth/google/callback",
+      "title": "https://www.roblox.com.pt/communities/295563282319/One-Three-Family",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7047,7 +7047,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://vikas7350.github.io/Netflix_clone",
+      "title": "https://zorkari-rulmero-mavzelo.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7069,7 +7069,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://tara-facebook.blogspot.com/",
+      "title": "https://zermari-mavdoro-velkari.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7091,7 +7091,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://z-facebook.blogspot.com/",
+      "title": "https://zermuko-ravzari-dorkavi.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7113,7 +7113,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://eu-facebook.blogspot.com/",
+      "title": "https://zavdoro-kervmari-mavzelo.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7135,7 +7135,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://facebooklogin-page.blogspot.com/",
+      "title": "https://zavluko-mavdoro-velkari.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7157,7 +7157,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://brasil-facebook.blogspot.com/",
+      "title": "https://ppwoqeuqwhs.blogspot.com/?id=077c0c4e&m=1",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7179,7 +7179,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://ns2.coinbex.app/",
+      "title": "https://whateep.sbs/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7201,7 +7201,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://microsoftsignin.azurewebsites.net/",
+      "title": "https://pcksirlse.top/query/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7223,7 +7223,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://metamaskeswallet.gitbook.io/us/",
+      "title": "https://vemzari-kulmero-dorkavi.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7245,7 +7245,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://coinbase-rewards.weebly.com/",
+      "title": "https://velvori-zermari-rulmuko.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7267,7 +7267,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://www.www-uspstracking.com/",
+      "title": "https://www.my-wame.homes/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7289,7 +7289,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://bas.api.usps.zda.com/",
+      "title": "https://shiv-show.github.io/prac/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7311,7 +7311,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://instagramlogin68.blogspot.com/",
+      "title": "https://portal.sflclinic.org/?rid=TyR2i16",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7333,7 +7333,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://whatsapp.waplusapks.net/",
+      "title": "https://ruldoro-kavdani-zavmuko.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7355,7 +7355,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://facebook-vn-com.blogspot.com/",
+      "title": "https://ruldani-kervmari-zavzelo.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7377,7 +7377,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://icloud.delacion.com/",
+      "title": "https://rulmari-zavkari-kervzelo.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7399,7 +7399,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743",
+      "title": "https://ruldani-velzuko-kervmari.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7421,7 +7421,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html",
+      "title": "https://weathered-brook-d526.78322479.workers.dev/information_privacy_center/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7443,7 +7443,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://googlesupportt.netlify.app/",
+      "title": "https://fiverr.project-new.web.id/project/gig",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7465,7 +7465,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://instagram-jennifer.blogspot.com/",
+      "title": "https://jihadelyoussfi15-dotcom.github.io/google/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7487,7 +7487,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://netflix-clown-blush.vercel.app/",
+      "title": "https://walmartbestmy.com/register?inviteCode=PWIG6P",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7509,7 +7509,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://coinbase-signin.firebaseapp.com/",
+      "title": "https://eng-start-terezor.pages.dev/robots.txt",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7531,7 +7531,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://netflixgpt-sigma.vercel.app/",
+      "title": "https://mavlori-zavdoro-kervdani.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7553,7 +7553,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://instagram-zeta.vercel.app/",
+      "title": "https://mavlori-zermari-dazkelo.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7575,7 +7575,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://instagram5.vercel.app/",
+      "title": "http://trk-us.ilfax.com/loader_only.php?rc=R-CT-P-SC&transaction_id=48CEA97D-F0F0-82A3-A977-10451444F242&pl=1026550259&pc_session_id=3s22qlfrigsjsms544tecbsfb0-65547&sid=3s22qlfrig",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7597,7 +7597,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://kie3ei-3.lulitagood544305gw10tr7g.workers.dev/facebook.com-1024553743",
+      "title": "http://binance-withdrawal-hold.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7619,7 +7619,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://us-trezr-start.pages.dev/robots.txt/",
+      "title": "https://kervdari-zulzuko-dorkelo.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7641,7 +7641,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://netflix-app-u4o2.vercel.app/",
+      "title": "https://ju4k26inp8-ut743hf3-ibocatj-sgssjzi.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7663,7 +7663,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743",
+      "title": "http://zavlani-kervzari-dazmero.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7685,7 +7685,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://binance-pnl.vercel.app/",
+      "title": "https://velkari-zavluko-kavmari.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7707,7 +7707,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html",
+      "title": "http://rulmelo-zavzani-kervmari.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7729,7 +7729,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://coinbaseupdate.weebly.com/",
+      "title": "https://rulmuko-velzari-kavdani.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7751,7 +7751,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://rulzani-kervumo-zorkelo.pages.dev/",
+      "title": "http://mavkari-velzuko-zermelo.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7773,7 +7773,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://instagramloginsignup.vercel.app/",
+      "title": "https://kervdoro-zulkani-ruldani.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7795,7 +7795,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://coinbase-109015.square.site/",
+      "title": "http://12608828685-hquyqtrn-g10fpo6t-8snwyhp.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7817,7 +7817,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://loginservice.cloud/E.VFa0REa9Ubbi?/linkedin/slink?code=afSN103785",
+      "title": "https://a80pzv34ql-wj959q85-orqsp8i-bfwglesuzd.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7839,7 +7839,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.roblox.com.et/games/118372546535316/1-Bubble-Gum-Escape?privateServerLinkCode=27114116549588106773334845736290",
+      "title": "http://mavzelo-zulzari-kervdari.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7861,7 +7861,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://auth.re/E.hnjgUtu3yCQWk0o?/linkedin/slink?code=afSN103785",
+      "title": "https://kervmari-ruldoro-mavzelo.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7883,7 +7883,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://checkthatout.com/c/WELLSFARGO/",
+      "title": "http://kervmuko-dorkelo-zavzari.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7905,7 +7905,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://steamcommnnunity.com/tradeoffer/new/?partner=93487593&token=R82vFy35p",
+      "title": "http://dearly-lucy-300.rehost.page/extra.html",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7927,7 +7927,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://glittery-dodol-d87481.netlify.app/",
+      "title": "https://midasbuy-reward-get-official.cc.cd/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7949,7 +7949,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://www.mentallevel.es/downloadpath/adobenstaller.html",
+      "title": "https://eojo4g6zmz-bmvux1x-niqdkxu-brukg67.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7971,7 +7971,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://instagram-clone-tan-one.vercel.app/",
+      "title": "https://mydpd.igweb.help/track-ch/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7993,7 +7993,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://instagram-clone-tan-one.vercel.app/auth",
+      "title": "https://mydpd.elycf.cc/track-ch/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8015,7 +8015,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.roblox.ly/users/4535928399/profile",
+      "title": "http://www.ikonuc.com/app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8037,7 +8037,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://securepayment.att-mobility.com/securepayment/data/",
+      "title": "http://www.ikonuc.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8059,7 +8059,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://wondrous-panda-013605.netlify.app/",
+      "title": "https://s.teaqwo.homes/p/caq-avp/jmencser/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8081,7 +8081,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://m.xpjtep.top/",
+      "title": "https://bookingdirect.inhote18.com/1362911369",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8103,7 +8103,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://ssmbox3.cc/",
+      "title": "http://www.instagramloginsignup.vercel.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8125,7 +8125,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://mtmsckxloguzz.gitbook.io/",
+      "title": "https://as2updk-8458884365-jikamgq-nkwucau.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8147,7 +8147,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://9lse3-wx50f4-pm2zb-9r7ta.pages.dev/",
+      "title": "http://coinbase-signin.web.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8169,7 +8169,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://96268647237-gpytybrlu-pdxtun9t5fh-pwzvqhn.pages.dev/",
+      "title": "https://s.teaqwo.homes/p/bas-avp/jmencser/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8191,7 +8191,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://sp29ct-favik-biz-korun-zemro.pages.dev/",
+      "title": "https://hsbc.ratereset.net/customer/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8213,7 +8213,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://zermelo-rulmari-kervdoro.pages.dev/",
+      "title": "https://hsbc.ratereset.net/index.html",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8235,7 +8235,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://mavlori-rulmari-zavkari.pages.dev/",
+      "title": "https://9640959-04dn1d4-d8sd4h6-lomfb0rfbs.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8257,7 +8257,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://m9560z-sigj-hm0-l9d9-d6wh61.pages.dev/",
+      "title": "http://babygirl-kohl.vercel.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8279,7 +8279,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://vulaedqd-7749l2qi-uup6t3o-tmrszespb.pages.dev/",
+      "title": "https://756401544-bvxgpvnrcl-h54gzap-ijxesragx.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8301,7 +8301,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://zavkari-mavzani-kervzelo.pages.dev/",
+      "title": "https://68c7vtag08-0ydxkcyp-yw50kxqxrv-lljinpp4c.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8323,7 +8323,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://5098855702-016094402-hghpcmrjsank-odpnjsrh4mxq.pages.dev/",
+      "title": "https://6869421-typwzsgl-994563717-uelqvqm.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8345,7 +8345,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://zv09ajanhpi6-sgwvhjsuqgsh-032620606837-jycrwhbx-4032813.pages.dev/",
+      "title": "https://instagramfollowers146.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8367,7 +8367,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://izld0v-gyd-jv5-fhdvkp-vevoi.pages.dev/",
+      "title": "https://158-158-108-227.cprapid.com/ch/rewards.php",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8389,7 +8389,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://lw8qwczu16j-3ceueg1yat3h-ntkcjan-ubr5b7mlux-sozmsct.pages.dev/",
+      "title": "https://nlenergiesave.anime-voice.com/chnews-helsanaprime-new645656565#aGVVV2d1VWp5bTlOUnErc1dSVjkwRVJZcC9SamppUVdic3dJbDR5RGhENEp2SEplZUtEY01Za3NIL3VsdzBOamt5N0Zqem4wd3luN3lGS1BUU",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8411,7 +8411,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://dazvuko-kervdani-zermelo.pages.dev/",
+      "title": "https://fgv-wittenbach.ch/Support-Center110182/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8433,7 +8433,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://bodqepvl-xtj89s4bqwrs-ncuclbdbasx-osgqazx.pages.dev/",
+      "title": "https://site-d0rkpgv5k.godaddysites.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8455,7 +8455,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://zulkelo-dazmuko-velzari.pages.dev/",
+      "title": "https://bricksandbusiness.com/Kunden-Support1928290",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8477,7 +8477,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://qavrexa-kxt-zolquni-r7x4hc35.pages.dev/",
+      "title": "https://site-iowja6lcx.godaddysites.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8499,7 +8499,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://rqn-a7u3yo-4dd78-0pro-wx9.pages.dev/",
+      "title": "https://rfp.butiernational.com/b4638c9dccaab",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8521,7 +8521,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://rsm-byd-6hpy-ny7tw-7rrq7d.pages.dev/",
+      "title": "https://rfp.butiernational.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8543,7 +8543,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://sgtpvspjshe-jvc1u52dd-onb1adjm-245465661900-039133162676.pages.dev/",
+      "title": "https://site-6vfrzktlf.godaddysites.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8565,7 +8565,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://zavzelo-rulmuko-kervmari.pages.dev/",
+      "title": "https://site-x8kr51zpg.godaddysites.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8587,7 +8587,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://vnh3us9m-spjodlz-unqjnhpcvvpq-yhrfbdvemfz-5nki3s5ugh.pages.dev/",
+      "title": "https://www.thrft66.org/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8609,7 +8609,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://jmq2b13-cmstlj2l-404591235-ojpohclq-yjanvca.pages.dev/",
+      "title": "http://poljhncreditfed-lowed-expansion.wasmer.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8631,7 +8631,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://sisju-ftqvs-f219u-6jn5b-stw1.pages.dev/",
+      "title": "http://roblox.com.kz/users/2105083327/profile",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8653,7 +8653,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://38vn36-q54w-23u4m-rwt0-xxe3qj.pages.dev/",
+      "title": "https://www.roblox.com.pt/games/100968599141301/4nn1s-PIace?privateServerLinkCode=41754874596653477738451683929195",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8675,7 +8675,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://clmconplbrjv-3z98wletlte-rmrkjal-n7h1qon6wh9.pages.dev/",
+      "title": "http://www.my-netflix-clone-sigma.vercel.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8697,7 +8697,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://mbtzp29fsg-qwxkn51rvl-1s5s8g-yd814bg42.pages.dev/",
+      "title": "https://xsobn-4iv-eumi-abasb-11122026-aa.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
