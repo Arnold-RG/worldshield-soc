@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-24T16:31:44Z",
+  "generated_at": "2026-12-24T21:36:20Z",
   "label": "Near-real-time cached threat activity from public feeds",
   "cache_note": "This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.",
   "simulated": false,
@@ -18,7 +18,7 @@
       "licence_url": "https://urlhaus.abuse.ch/api/",
       "role_note": "Recent malware URLs. A mapped country is the DB-IP country of an IP literal in the URL, not a victim.",
       "last_updated": null,
-      "fetched_at": "2026-12-24T16:31:44Z",
+      "fetched_at": "2026-12-24T21:36:20Z",
       "ok": false,
       "error": "HTTPError: HTTP Error 410: Gone URLhaus now requires a free Auth-Key from https://auth.abuse.ch/. Set ABUSECH_AUTH_KEY to enable this feed. No key is committed.",
       "parsed_count": 0,
@@ -35,7 +35,7 @@
       "licence_url": "https://threatfox.abuse.ch/api/",
       "role_note": "Recent indicators. A mapped country is the DB-IP country of an IP literal in the indicator, not a victim.",
       "last_updated": null,
-      "fetched_at": "2026-12-24T16:31:44Z",
+      "fetched_at": "2026-12-24T21:36:20Z",
       "ok": false,
       "error": "HTTPError: HTTP Error 410: Gone ThreatFox now requires a free Auth-Key from https://auth.abuse.ch/. Set ABUSECH_AUTH_KEY to enable this feed. No key is committed.",
       "parsed_count": 0,
@@ -52,7 +52,7 @@
       "licence_url": "https://feodotracker.abuse.ch/blocklist/",
       "role_note": "Botnet C2 addresses. The country is the one Feodo publishes for that address, not a victim country.",
       "last_updated": "2026-03-04T14:28:39Z",
-      "fetched_at": "2026-12-24T16:31:44Z",
+      "fetched_at": "2026-12-24T21:36:20Z",
       "ok": true,
       "error": null,
       "parsed_count": 5,
@@ -69,8 +69,8 @@
       "licence": "Use only under the Spamhaus DROP terms. This cache attributes Spamhaus and does not resell the lists.",
       "licence_url": "https://www.spamhaus.org/drop/",
       "role_note": "Listed networks. Country is the DB-IP country of the network address, not a victim country. The file has one last-modified time, not a timestamp per network, so these rows are left out of the 24 hour chart.",
-      "last_updated": "2026-12-24T15:56:44Z",
-      "fetched_at": "2026-12-24T16:31:44Z",
+      "last_updated": "2026-12-24T20:56:44Z",
+      "fetched_at": "2026-12-24T21:36:20Z",
       "ok": true,
       "error": null,
       "parsed_count": 1769,
@@ -89,7 +89,7 @@
       "licence_url": "https://isc.sans.edu/api/",
       "role_note": "Source addresses reported to DShield sensors, grouped by the country of the source. The target number in the API is a destination-address count, not a target country. SANS describes the country table as about the last 30 days and does not stamp each row. SANS ISC InfoCon at fetch time: green.",
       "last_updated": null,
-      "fetched_at": "2026-12-24T16:31:44Z",
+      "fetched_at": "2026-12-24T21:36:20Z",
       "ok": true,
       "error": null,
       "parsed_count": 314,
@@ -106,7 +106,7 @@
       "licence_url": "https://sslbl.abuse.ch/blacklist/",
       "role_note": "IP addresses associated with malicious SSL certificates. A mapped country is the DB-IP country of the address, not a victim. The publisher marked this list deprecated in January 2025; an empty parse is reported honestly.",
       "last_updated": "2025-01-03T11:30:00Z",
-      "fetched_at": "2026-12-24T16:31:44Z",
+      "fetched_at": "2026-12-24T21:36:20Z",
       "ok": true,
       "error": null,
       "parsed_count": 0,
@@ -122,8 +122,8 @@
       "licence": "Use only under the Spamhaus DROP terms. This cache attributes Spamhaus and does not resell the lists.",
       "licence_url": "https://www.spamhaus.org/drop/",
       "role_note": "Autonomous systems listed by Spamhaus ASN-DROP. These are network listings, not attack paths, and are not drawn as globe arcs.",
-      "last_updated": "2026-12-24T15:56:44Z",
-      "fetched_at": "2026-12-24T16:31:44Z",
+      "last_updated": "2026-12-24T21:26:44Z",
+      "fetched_at": "2026-12-24T21:36:20Z",
       "ok": true,
       "error": null,
       "parsed_count": 507,
@@ -140,7 +140,7 @@
       "licence_url": "https://openphish.com/",
       "role_note": "Phishing URLs. A mapped country is the DB-IP country of an IP literal in the URL, not a victim. The file has no per-row timestamp, so these rows are left out of the 24 hour chart.",
       "last_updated": null,
-      "fetched_at": "2026-12-24T16:31:44Z",
+      "fetched_at": "2026-12-24T21:36:20Z",
       "ok": true,
       "error": null,
       "parsed_count": 300,
@@ -157,7 +157,7 @@
       "licence_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "role_note": "Vulnerabilities CISA lists as known to be exploited. They are not placed on the globe.",
       "last_updated": "2026-12-23T17:48:01Z",
-      "fetched_at": "2026-12-24T16:31:44Z",
+      "fetched_at": "2026-12-24T21:36:20Z",
       "ok": true,
       "error": null,
       "parsed_count": 1867,
@@ -183,8 +183,8 @@
     "sslbl": 0,
     "asndrop": 507,
     "openphish": 300,
-    "dshield_source_addresses": 242283,
-    "dshield_source_reports": 645038877,
+    "dshield_source_addresses": 242313,
+    "dshield_source_reports": 653149562,
     "countries": 206,
     "kev": 1867,
     "kev_listed": 30,
@@ -202,9 +202,9 @@
       "name": "United States of America",
       "lat": 39.538,
       "lon": -97.483,
-      "source_addresses": 54506,
-      "source_reports": 229848214,
-      "persistence_days": 245.774,
+      "source_addresses": 54507,
+      "source_reports": 230209680,
+      "persistence_days": 245.7718,
       "host_observations": 679,
       "by_feed": {
         "feodo": {
@@ -214,8 +214,8 @@
           "observations": 676
         },
         "dshield": {
-          "source_addresses": 54506,
-          "source_reports": 229848214,
+          "source_addresses": 54507,
+          "source_reports": 230209680,
           "observations": 0
         }
       },
@@ -232,17 +232,17 @@
       "name": "People's Republic of China",
       "lat": 32.498,
       "lon": 106.337,
-      "source_addresses": 33911,
-      "source_reports": 14122325,
-      "persistence_days": 268.8629,
+      "source_addresses": 33913,
+      "source_reports": 14252127,
+      "persistence_days": 268.8472,
       "host_observations": 101,
       "by_feed": {
         "spamhaus": {
           "observations": 101
         },
         "dshield": {
-          "source_addresses": 33911,
-          "source_reports": 14122325,
+          "source_addresses": 33913,
+          "source_reports": 14252127,
           "observations": 0
         }
       },
@@ -257,17 +257,17 @@
       "name": "Russia",
       "lat": 58.249,
       "lon": 44.686,
-      "source_addresses": 13941,
-      "source_reports": 12726528,
-      "persistence_days": 112.9635,
+      "source_addresses": 13950,
+      "source_reports": 15046359,
+      "persistence_days": 112.9142,
       "host_observations": 43,
       "by_feed": {
         "spamhaus": {
           "observations": 43
         },
         "dshield": {
-          "source_addresses": 13941,
-          "source_reports": 12726528,
+          "source_addresses": 13950,
+          "source_reports": 15046359,
           "observations": 0
         }
       },
@@ -282,17 +282,17 @@
       "name": "Canada",
       "lat": 60.324,
       "lon": -101.911,
-      "source_addresses": 12645,
-      "source_reports": 44979424,
-      "persistence_days": 103.3369,
+      "source_addresses": 12646,
+      "source_reports": 44995885,
+      "persistence_days": 103.3293,
       "host_observations": 89,
       "by_feed": {
         "spamhaus": {
           "observations": 89
         },
         "dshield": {
-          "source_addresses": 12645,
-          "source_reports": 44979424,
+          "source_addresses": 12646,
+          "source_reports": 44995885,
           "observations": 0
         }
       },
@@ -306,17 +306,17 @@
       "name": "Brazil",
       "lat": -12.099,
       "lon": -49.559,
-      "source_addresses": 7369,
-      "source_reports": 5875831,
-      "persistence_days": 101.7126,
+      "source_addresses": 7370,
+      "source_reports": 5990013,
+      "persistence_days": 101.6997,
       "host_observations": 6,
       "by_feed": {
         "spamhaus": {
           "observations": 6
         },
         "dshield": {
-          "source_addresses": 7369,
-          "source_reports": 5875831,
+          "source_addresses": 7370,
+          "source_reports": 5990013,
           "observations": 0
         }
       },
@@ -332,8 +332,8 @@
       "lat": 54.403,
       "lon": -2.116,
       "source_addresses": 6815,
-      "source_reports": 33876043,
-      "persistence_days": 391.5933,
+      "source_reports": 34803230,
+      "persistence_days": 391.5953,
       "host_observations": 108,
       "by_feed": {
         "feodo": {
@@ -344,7 +344,7 @@
         },
         "dshield": {
           "source_addresses": 6815,
-          "source_reports": 33876043,
+          "source_reports": 34803230,
           "observations": 0
         }
       },
@@ -360,17 +360,17 @@
       "name": "Pakistan",
       "lat": 29.328,
       "lon": 68.546,
-      "source_addresses": 6539,
-      "source_reports": 8366555,
-      "persistence_days": 156.5742,
+      "source_addresses": 6542,
+      "source_reports": 8623737,
+      "persistence_days": 156.5344,
       "host_observations": 7,
       "by_feed": {
         "spamhaus": {
           "observations": 7
         },
         "dshield": {
-          "source_addresses": 6539,
-          "source_reports": 8366555,
+          "source_addresses": 6542,
+          "source_reports": 8623737,
           "observations": 0
         }
       },
@@ -386,8 +386,8 @@
       "lat": 50.962,
       "lon": 9.678,
       "source_addresses": 6420,
-      "source_reports": 25478650,
-      "persistence_days": 189.2783,
+      "source_reports": 25725342,
+      "persistence_days": 189.2793,
       "host_observations": 62,
       "by_feed": {
         "spamhaus": {
@@ -395,7 +395,7 @@
         },
         "dshield": {
           "source_addresses": 6420,
-          "source_reports": 25478650,
+          "source_reports": 25725342,
           "observations": 0
         }
       },
@@ -435,17 +435,17 @@
       "name": "Netherlands",
       "lat": 52.422,
       "lon": 5.611,
-      "source_addresses": 5468,
-      "source_reports": 39817170,
-      "persistence_days": 207.9685,
+      "source_addresses": 5469,
+      "source_reports": 40158004,
+      "persistence_days": 207.9344,
       "host_observations": 80,
       "by_feed": {
         "spamhaus": {
           "observations": 80
         },
         "dshield": {
-          "source_addresses": 5468,
-          "source_reports": 39817170,
+          "source_addresses": 5469,
+          "source_reports": 40158004,
           "observations": 0
         }
       },
@@ -461,8 +461,8 @@
       "lat": 22.687,
       "lon": 79.358,
       "source_addresses": 5126,
-      "source_reports": 3391436,
-      "persistence_days": 184.9323,
+      "source_reports": 3392851,
+      "persistence_days": 184.9325,
       "host_observations": 28,
       "by_feed": {
         "spamhaus": {
@@ -470,7 +470,7 @@
         },
         "dshield": {
           "source_addresses": 5126,
-          "source_reports": 3391436,
+          "source_reports": 3392851,
           "observations": 0
         }
       },
@@ -510,17 +510,17 @@
       "name": "France",
       "lat": 46.696,
       "lon": 2.552,
-      "source_addresses": 4218,
-      "source_reports": 46253032,
-      "persistence_days": 187.8326,
+      "source_addresses": 4219,
+      "source_reports": 46259719,
+      "persistence_days": 187.7966,
       "host_observations": 26,
       "by_feed": {
         "spamhaus": {
           "observations": 26
         },
         "dshield": {
-          "source_addresses": 4218,
-          "source_reports": 46253032,
+          "source_addresses": 4219,
+          "source_reports": 46259719,
           "observations": 0
         }
       },
@@ -535,17 +535,17 @@
       "name": "Singapore",
       "lat": 1.367,
       "lon": 103.817,
-      "source_addresses": 3771,
-      "source_reports": 11054019,
-      "persistence_days": 135.3832,
+      "source_addresses": 3773,
+      "source_reports": 12435171,
+      "persistence_days": 135.34,
       "host_observations": 10,
       "by_feed": {
         "spamhaus": {
           "observations": 10
         },
         "dshield": {
-          "source_addresses": 3771,
-          "source_reports": 11054019,
+          "source_addresses": 3773,
+          "source_reports": 12435171,
           "observations": 0
         }
       },
@@ -585,9 +585,9 @@
       "name": "Japan",
       "lat": 36.143,
       "lon": 138.442,
-      "source_addresses": 3291,
-      "source_reports": 4557768,
-      "persistence_days": 146.0061,
+      "source_addresses": 3292,
+      "source_reports": 4593699,
+      "persistence_days": 145.9717,
       "host_observations": 96,
       "by_feed": {
         "feodo": {
@@ -597,8 +597,8 @@
           "observations": 95
         },
         "dshield": {
-          "source_addresses": 3291,
-          "source_reports": 4557768,
+          "source_addresses": 3292,
+          "source_reports": 4593699,
           "observations": 0
         }
       },
@@ -640,8 +640,8 @@
       "lat": 40.091,
       "lon": -3.465,
       "source_addresses": 2548,
-      "source_reports": 915429,
-      "persistence_days": 87.6295,
+      "source_reports": 925327,
+      "persistence_days": 87.6299,
       "host_observations": 12,
       "by_feed": {
         "spamhaus": {
@@ -649,7 +649,7 @@
         },
         "dshield": {
           "source_addresses": 2548,
-          "source_reports": 915429,
+          "source_reports": 925327,
           "observations": 0
         }
       },
@@ -689,8 +689,8 @@
       "lat": -0.954,
       "lon": 101.893,
       "source_addresses": 2442,
-      "source_reports": 2794098,
-      "persistence_days": 182.4066,
+      "source_reports": 2806774,
+      "persistence_days": 182.407,
       "host_observations": 10,
       "by_feed": {
         "spamhaus": {
@@ -698,7 +698,7 @@
         },
         "dshield": {
           "source_addresses": 2442,
-          "source_reports": 2794098,
+          "source_reports": 2806774,
           "observations": 0
         }
       },
@@ -757,17 +757,17 @@
       "name": "Vietnam",
       "lat": 21.715,
       "lon": 105.387,
-      "source_addresses": 1926,
-      "source_reports": 3971689,
-      "persistence_days": 221.4844,
+      "source_addresses": 1927,
+      "source_reports": 4105022,
+      "persistence_days": 221.3773,
       "host_observations": 9,
       "by_feed": {
         "spamhaus": {
           "observations": 9
         },
         "dshield": {
-          "source_addresses": 1926,
-          "source_reports": 3971689,
+          "source_addresses": 1927,
+          "source_reports": 4105022,
           "observations": 0
         }
       },
@@ -782,17 +782,17 @@
       "name": "Iran",
       "lat": 32.166,
       "lon": 54.931,
-      "source_addresses": 1878,
-      "source_reports": 1967854,
-      "persistence_days": 39.6917,
+      "source_addresses": 1882,
+      "source_reports": 2071159,
+      "persistence_days": 39.6095,
       "host_observations": 6,
       "by_feed": {
         "spamhaus": {
           "observations": 6
         },
         "dshield": {
-          "source_addresses": 1878,
-          "source_reports": 1967854,
+          "source_addresses": 1882,
+          "source_reports": 2071159,
           "observations": 0
         }
       },
@@ -808,8 +808,8 @@
       "lat": 46.719,
       "lon": 7.464,
       "source_addresses": 1866,
-      "source_reports": 8455220,
-      "persistence_days": 237.3408,
+      "source_reports": 8492153,
+      "persistence_days": 237.3414,
       "host_observations": 8,
       "by_feed": {
         "spamhaus": {
@@ -817,7 +817,7 @@
         },
         "dshield": {
           "source_addresses": 1866,
-          "source_reports": 8455220,
+          "source_reports": 8492153,
           "observations": 0
         }
       },
@@ -832,8 +832,8 @@
       "lat": 65.859,
       "lon": 19.017,
       "source_addresses": 1787,
-      "source_reports": 2807941,
-      "persistence_days": 189.3464,
+      "source_reports": 2816067,
+      "persistence_days": 189.347,
       "host_observations": 2,
       "by_feed": {
         "spamhaus": {
@@ -841,7 +841,7 @@
         },
         "dshield": {
           "source_addresses": 1787,
-          "source_reports": 2807941,
+          "source_reports": 2816067,
           "observations": 0
         }
       },
@@ -906,7 +906,7 @@
       "lon": 134.05,
       "source_addresses": 1537,
       "source_reports": 1776553,
-      "persistence_days": 117.9005,
+      "persistence_days": 117.9089,
       "host_observations": 10,
       "by_feed": {
         "spamhaus": {
@@ -953,8 +953,8 @@
       "lat": 44.732,
       "lon": 11.077,
       "source_addresses": 1388,
-      "source_reports": 2551299,
-      "persistence_days": 146.3638,
+      "source_reports": 2555001,
+      "persistence_days": 146.3646,
       "host_observations": 4,
       "by_feed": {
         "spamhaus": {
@@ -962,7 +962,7 @@
         },
         "dshield": {
           "source_addresses": 1388,
-          "source_reports": 2551299,
+          "source_reports": 2555001,
           "observations": 0
         }
       },
@@ -977,14 +977,14 @@
       "name": "Guatemala",
       "lat": 14.982,
       "lon": -90.497,
-      "source_addresses": 1361,
-      "source_reports": 105624,
-      "persistence_days": 84.1859,
+      "source_addresses": 1362,
+      "source_reports": 148318,
+      "persistence_days": 84.2166,
       "host_observations": 0,
       "by_feed": {
         "dshield": {
-          "source_addresses": 1361,
-          "source_reports": 105624,
+          "source_addresses": 1362,
+          "source_reports": 148318,
           "observations": 0
         }
       },
@@ -998,8 +998,8 @@
       "lat": 42.509,
       "lon": 25.157,
       "source_addresses": 1269,
-      "source_reports": 65486012,
-      "persistence_days": 106.1332,
+      "source_reports": 66068624,
+      "persistence_days": 106.1805,
       "host_observations": 8,
       "by_feed": {
         "spamhaus": {
@@ -1007,7 +1007,7 @@
         },
         "dshield": {
           "source_addresses": 1269,
-          "source_reports": 65486012,
+          "source_reports": 66068624,
           "observations": 0
         }
       },
@@ -1212,7 +1212,7 @@
       "lon": 122.465,
       "source_addresses": 887,
       "source_reports": 1346174,
-      "persistence_days": 219.4194,
+      "persistence_days": 219.4205,
       "host_observations": 1,
       "by_feed": {
         "spamhaus": {
@@ -1284,8 +1284,8 @@
       "lat": 47.087,
       "lon": 19.448,
       "source_addresses": 744,
-      "source_reports": 266390,
-      "persistence_days": 58.5511,
+      "source_reports": 275306,
+      "persistence_days": 58.5524,
       "host_observations": 4,
       "by_feed": {
         "spamhaus": {
@@ -1293,7 +1293,7 @@
         },
         "dshield": {
           "source_addresses": 744,
-          "source_reports": 266390,
+          "source_reports": 275306,
           "observations": 0
         }
       },
@@ -1349,8 +1349,8 @@
       "lat": 23.466,
       "lon": 54.547,
       "source_addresses": 690,
-      "source_reports": 3834413,
-      "persistence_days": 131.7072,
+      "source_reports": 3993686,
+      "persistence_days": 131.7101,
       "host_observations": 2,
       "by_feed": {
         "spamhaus": {
@@ -1358,7 +1358,7 @@
         },
         "dshield": {
           "source_addresses": 690,
-          "source_reports": 3834413,
+          "source_reports": 3993686,
           "observations": 0
         }
       },
@@ -1372,17 +1372,17 @@
       "name": "Finland",
       "lat": 63.252,
       "lon": 27.276,
-      "source_addresses": 668,
-      "source_reports": 1152466,
-      "persistence_days": 149.2186,
+      "source_addresses": 669,
+      "source_reports": 1172768,
+      "persistence_days": 149.0374,
       "host_observations": 2,
       "by_feed": {
         "spamhaus": {
           "observations": 2
         },
         "dshield": {
-          "source_addresses": 668,
-          "source_reports": 1152466,
+          "source_addresses": 669,
+          "source_reports": 1172768,
           "observations": 0
         }
       },
@@ -1397,8 +1397,8 @@
       "lat": 49.054,
       "lon": 68.686,
       "source_addresses": 655,
-      "source_reports": 4437608,
-      "persistence_days": 173.0824,
+      "source_reports": 5195415,
+      "persistence_days": 173.0992,
       "host_observations": 3,
       "by_feed": {
         "spamhaus": {
@@ -1406,7 +1406,7 @@
         },
         "dshield": {
           "source_addresses": 655,
-          "source_reports": 4437608,
+          "source_reports": 5195415,
           "observations": 0
         }
       },
@@ -1422,8 +1422,8 @@
       "lat": 55.104,
       "lon": 24.09,
       "source_addresses": 568,
-      "source_reports": 2163096,
-      "persistence_days": 99.6637,
+      "source_reports": 2179772,
+      "persistence_days": 99.6655,
       "host_observations": 15,
       "by_feed": {
         "spamhaus": {
@@ -1431,7 +1431,7 @@
         },
         "dshield": {
           "source_addresses": 568,
-          "source_reports": 2163096,
+          "source_reports": 2179772,
           "observations": 0
         }
       },
@@ -1447,8 +1447,8 @@
       "lat": 49.882,
       "lon": 15.378,
       "source_addresses": 534,
-      "source_reports": 708863,
-      "persistence_days": 117.412,
+      "source_reports": 716123,
+      "persistence_days": 117.4139,
       "host_observations": 2,
       "by_feed": {
         "spamhaus": {
@@ -1456,7 +1456,7 @@
         },
         "dshield": {
           "source_addresses": 534,
-          "source_reports": 708863,
+          "source_reports": 716123,
           "observations": 0
         }
       },
@@ -1715,7 +1715,7 @@
       "lon": 9.018,
       "source_addresses": 355,
       "source_reports": 8331864,
-      "persistence_days": 196.9746,
+      "persistence_days": 196.9831,
       "host_observations": 0,
       "by_feed": {
         "dshield": {
@@ -1805,7 +1805,7 @@
       "lon": 47.211,
       "source_addresses": 314,
       "source_reports": 1127073,
-      "persistence_days": 159.0987,
+      "persistence_days": 159.1019,
       "host_observations": 0,
       "by_feed": {
         "dshield": {
@@ -1889,8 +1889,8 @@
       "lat": -4.677,
       "lon": 55.48,
       "source_addresses": 272,
-      "source_reports": 2641179,
-      "persistence_days": 85.7757,
+      "source_reports": 2647592,
+      "persistence_days": 85.7794,
       "host_observations": 15,
       "by_feed": {
         "spamhaus": {
@@ -1898,7 +1898,7 @@
         },
         "dshield": {
           "source_addresses": 272,
-          "source_reports": 2641179,
+          "source_reports": 2647592,
           "observations": 0
         }
       },
@@ -3467,6 +3467,26 @@
       ]
     },
     {
+      "code": "TM",
+      "name": "Turkmenistan",
+      "lat": 39.855,
+      "lon": 58.677,
+      "source_addresses": 16,
+      "source_reports": 678336,
+      "persistence_days": 159.0,
+      "host_observations": 0,
+      "by_feed": {
+        "dshield": {
+          "source_addresses": 16,
+          "source_reports": 678336,
+          "observations": 0
+        }
+      },
+      "types": [
+        "sensor-source"
+      ]
+    },
+    {
       "code": "MG",
       "name": "Madagascar",
       "lat": -18.628,
@@ -3503,26 +3523,6 @@
         "dshield": {
           "source_addresses": 15,
           "source_reports": 911,
-          "observations": 0
-        }
-      },
-      "types": [
-        "sensor-source"
-      ]
-    },
-    {
-      "code": "TM",
-      "name": "Turkmenistan",
-      "lat": 39.855,
-      "lon": 58.677,
-      "source_addresses": 15,
-      "source_reports": 646480,
-      "persistence_days": 167.4667,
-      "host_observations": 0,
-      "by_feed": {
-        "dshield": {
-          "source_addresses": 15,
-          "source_reports": 646480,
           "observations": 0
         }
       },
@@ -3724,13 +3724,13 @@
       "lat": 3.569,
       "lon": 45.192,
       "source_addresses": 12,
-      "source_reports": 508874,
-      "persistence_days": 61.5833,
+      "source_reports": 538955,
+      "persistence_days": 61.6667,
       "host_observations": 0,
       "by_feed": {
         "dshield": {
           "source_addresses": 12,
-          "source_reports": 508874,
+          "source_reports": 538955,
           "observations": 0
         }
       },
@@ -4663,31 +4663,31 @@
     {
       "code": "US",
       "name": "United States of America",
-      "value": 54506,
+      "value": 54507,
       "metric": "DShield source addresses located in this country"
     },
     {
       "code": "CN",
       "name": "People's Republic of China",
-      "value": 33911,
+      "value": 33913,
       "metric": "DShield source addresses located in this country"
     },
     {
       "code": "RU",
       "name": "Russia",
-      "value": 13941,
+      "value": 13950,
       "metric": "DShield source addresses located in this country"
     },
     {
       "code": "CA",
       "name": "Canada",
-      "value": 12645,
+      "value": 12646,
       "metric": "DShield source addresses located in this country"
     },
     {
       "code": "BR",
       "name": "Brazil",
-      "value": 7369,
+      "value": 7370,
       "metric": "DShield source addresses located in this country"
     },
     {
@@ -4699,7 +4699,7 @@
     {
       "code": "PK",
       "name": "Pakistan",
-      "value": 6539,
+      "value": 6542,
       "metric": "DShield source addresses located in this country"
     },
     {
@@ -4717,7 +4717,7 @@
     {
       "code": "NL",
       "name": "Netherlands",
-      "value": 5468,
+      "value": 5469,
       "metric": "DShield source addresses located in this country"
     }
   ],
@@ -4893,7 +4893,7 @@
   ],
   "severity_note": "Severity is a local triage heuristic derived from published feed fields (for example ThreatFox confidence, Feodo C2 role, or CISA ransomware use). It is not a vendor-assigned score.",
   "timeline": {
-    "end": "2026-12-24T16:31:44Z",
+    "end": "2026-12-24T21:36:20Z",
     "hours": 24,
     "buckets": [
       0,
