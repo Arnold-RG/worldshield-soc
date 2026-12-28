@@ -1,17 +1,17 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-28T08:10:03Z (rule-based analyst).
-- Snapshot generated: 2026-12-28T08:09:53Z.
+- Report generated: 2026-12-28T19:04:56Z (rule-based analyst).
+- Snapshot generated: 2026-12-28T19:04:46Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-28T08:09:53Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 507 ASN-DROP listings; 442,532 DShield source addresses (720,132,671 sensor reports, about the last 30 days); 1,867 CISA KEV catalog entries.
-The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (89,580 source addresses), People's Republic of China (61,000 source addresses), Russia (27,395 source addresses), Canada (23,319 source addresses), Brazil (12,981 source addresses).
+WorldShield SOC refreshed its public-feed cache at 2026-12-28T19:04:46Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 507 ASN-DROP listings; 474,360 DShield source addresses (721,874,074 sensor reports, about the last 30 days); 1,870 CISA KEV catalog entries.
+The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (95,002 source addresses), People's Republic of China (64,741 source addresses), Russia (30,098 source addresses), Canada (25,153 source addresses), Brazil (13,689 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
-The newest CISA KEV entry in this cache is CVE-2026-156442 (Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability), added 2026-12-23.
+The newest CISA KEV entry in this cache is CVE-2026-152654 (SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability), added 2026-12-28.
 Feeds that did not return usable data in this run: abuse.ch URLhaus, abuse.ch ThreatFox. Treat those panels as stale.
 No fetched feed publishes a victim or target country, so this report does not rank target countries or draw attack paths.
 
@@ -19,19 +19,19 @@ No fetched feed publishes a victim or target country, so this report does not ra
 
 Each bar counts timestamps carried by the feeds during that hour of this cache window. An empty bar means those feeds had no timestamp then, not that an attack did not happen.
 No feed timestamps fell inside this 24-hour cache window, so the timeline is empty. That is a property of the stamps, not evidence that nothing happened.
-Threat-type counts over the full parse, not only the 24-hour window: drop-listing (1,768), phishing (235), sensor-source (100), QakBot (4), Emotet (1).
+Threat-type counts over the full parse, not only the 24-hour window: drop-listing (1,768), phishing (219), sensor-source (100), QakBot (4), Emotet (1).
 
 ## Top threats
 
 **Source countries (DShield source addresses, about 30 days of sensor reports):**
-- United States of America (US): 89,580 — DShield source addresses located in this country.
-- People's Republic of China (CN): 61,000 — DShield source addresses located in this country.
-- Russia (RU): 27,395 — DShield source addresses located in this country.
-- Canada (CA): 23,319 — DShield source addresses located in this country.
-- Brazil (BR): 12,981 — DShield source addresses located in this country.
-- Germany (DE): 11,629 — DShield source addresses located in this country.
-- Ukraine (UA): 10,815 — DShield source addresses located in this country.
-- India (IN): 10,545 — DShield source addresses located in this country.
+- United States of America (US): 95,002 — DShield source addresses located in this country.
+- People's Republic of China (CN): 64,741 — DShield source addresses located in this country.
+- Russia (RU): 30,098 — DShield source addresses located in this country.
+- Canada (CA): 25,153 — DShield source addresses located in this country.
+- Brazil (BR): 13,689 — DShield source addresses located in this country.
+- Germany (DE): 12,178 — DShield source addresses located in this country.
+- Ukraine (UA): 11,564 — DShield source addresses located in this country.
+- India (IN): 11,245 — DShield source addresses located in this country.
 **Malware families (from tags the feeds themselves published):**
 - QakBot: 4 indicators in the full parse.
 - Emotet: 1 indicators in the full parse.
@@ -46,20 +46,20 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - AS3563 (PILOT-ASN, country US): 1 listings or indicators.
 - AS5060 (DE-KAT, country NL): 1 listings or indicators.
 - AS5061 (DRH-RND, country NL): 1 listings or indicators.
-**Local triage severity on parsed events:** high 1,773, medium 254, low 81. See the method section for how these labels are assigned.
+**Local triage severity on parsed events:** high 1,773, medium 238, low 81. See the method section for how these labels are assigned.
 **Recent CISA Known Exploited Vulnerabilities (catalog dates, not exploit timestamps):**
+- CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (SonicWall SMA1000 Appliances), added 2026-12-28, ransomware campaign use: Unknown.
+- CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability (Six Apart Movable Type), added 2026-12-28, ransomware campaign use: Unknown.
+- CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (Rocket Software Rocket Terminal Emulator), added 2026-12-28, ransomware campaign use: Unknown.
 - CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (Quantum CatDV), added 2026-12-23, ransomware campaign use: Unknown.
 - CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (Quantum CatDV), added 2026-12-23, ransomware campaign use: Unknown.
 - CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability (Six Apart Movable Type), added 2026-12-23, ransomware campaign use: Unknown.
 - CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability (Six Apart Movable Type), added 2026-12-23, ransomware campaign use: Unknown.
 - CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability (ServiceNow ServiceNow AI Platform), added 2026-12-22, ransomware campaign use: Unknown.
-- CVE-2026-145459: Apple iOS and iPadOS SQL Injection Vulnerability (Apple iOS and iPadOS), added 2026-12-22, ransomware campaign use: Unknown.
-- CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability (Acronis Acronis Backup), added 2026-12-18, ransomware campaign use: Unknown.
-- CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability (Acronis Acronis Backup), added 2026-12-18, ransomware campaign use: Unknown.
 
 ## Recommended actions
 
-1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-156442, CVE-2026-156441, CVE-2026-125615, CVE-2026-144980, CVE-2026-138442, CVE-2026-145459). Confirm exposure against local inventory before treating a CVE as relevant.
+1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-152654, CVE-2026-139968, CVE-2026-155261, CVE-2026-156442, CVE-2026-156441, CVE-2026-125615). Confirm exposure against local inventory before treating a CVE as relevant.
 2. Block Feodo Tracker C2 addresses at the perimeter and review outbound traffic to those hosts. The Feodo country field is the location of the C2 address, not a victim country.
 3. Apply Spamhaus DROP and ASN-DROP listings only under Spamhaus terms, and only as a network-control input. Do not republish the raw lists.
 4. Hunt in local telemetry for the malware families that appear most often in this cache: QakBot, Emotet. Family names are the ones the feeds published.
