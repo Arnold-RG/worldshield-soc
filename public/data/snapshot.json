@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-28T19:04:46Z",
+  "generated_at": "2026-12-29T02:25:36Z",
   "label": "Near-real-time cached threat activity from public feeds",
   "cache_note": "This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.",
   "simulated": false,
@@ -18,7 +18,7 @@
       "licence_url": "https://urlhaus.abuse.ch/api/",
       "role_note": "Recent malware URLs. A mapped country is the DB-IP country of an IP literal in the URL, not a victim.",
       "last_updated": null,
-      "fetched_at": "2026-12-28T19:04:46Z",
+      "fetched_at": "2026-12-29T02:25:36Z",
       "ok": false,
       "error": "HTTPError: HTTP Error 410: Gone URLhaus now requires a free Auth-Key from https://auth.abuse.ch/. Set ABUSECH_AUTH_KEY to enable this feed. No key is committed.",
       "parsed_count": 0,
@@ -35,7 +35,7 @@
       "licence_url": "https://threatfox.abuse.ch/api/",
       "role_note": "Recent indicators. A mapped country is the DB-IP country of an IP literal in the indicator, not a victim.",
       "last_updated": null,
-      "fetched_at": "2026-12-28T19:04:46Z",
+      "fetched_at": "2026-12-29T02:25:36Z",
       "ok": false,
       "error": "HTTPError: HTTP Error 410: Gone ThreatFox now requires a free Auth-Key from https://auth.abuse.ch/. Set ABUSECH_AUTH_KEY to enable this feed. No key is committed.",
       "parsed_count": 0,
@@ -52,7 +52,7 @@
       "licence_url": "https://feodotracker.abuse.ch/blocklist/",
       "role_note": "Botnet C2 addresses. The country is the one Feodo publishes for that address, not a victim country.",
       "last_updated": "2026-03-04T14:28:39Z",
-      "fetched_at": "2026-12-28T19:04:46Z",
+      "fetched_at": "2026-12-29T02:25:36Z",
       "ok": true,
       "error": null,
       "parsed_count": 5,
@@ -69,8 +69,8 @@
       "licence": "Use only under the Spamhaus DROP terms. This cache attributes Spamhaus and does not resell the lists.",
       "licence_url": "https://www.spamhaus.org/drop/",
       "role_note": "Listed networks. Country is the DB-IP country of the network address, not a victim country. The file has one last-modified time, not a timestamp per network, so these rows are left out of the 24 hour chart.",
-      "last_updated": "2026-12-28T18:56:44Z",
-      "fetched_at": "2026-12-28T19:04:46Z",
+      "last_updated": "2026-12-29T01:56:44Z",
+      "fetched_at": "2026-12-29T02:25:36Z",
       "ok": true,
       "error": null,
       "parsed_count": 1768,
@@ -89,7 +89,7 @@
       "licence_url": "https://isc.sans.edu/api/",
       "role_note": "Source addresses reported to DShield sensors, grouped by the country of the source. The target number in the API is a destination-address count, not a target country. SANS describes the country table as about the last 30 days and does not stamp each row. SANS ISC InfoCon at fetch time: green.",
       "last_updated": null,
-      "fetched_at": "2026-12-28T19:04:46Z",
+      "fetched_at": "2026-12-29T02:25:36Z",
       "ok": true,
       "error": null,
       "parsed_count": 324,
@@ -106,7 +106,7 @@
       "licence_url": "https://sslbl.abuse.ch/blacklist/",
       "role_note": "IP addresses associated with malicious SSL certificates. A mapped country is the DB-IP country of the address, not a victim. The publisher marked this list deprecated in January 2025; an empty parse is reported honestly.",
       "last_updated": "2025-01-03T11:30:00Z",
-      "fetched_at": "2026-12-28T19:04:46Z",
+      "fetched_at": "2026-12-29T02:25:36Z",
       "ok": true,
       "error": null,
       "parsed_count": 0,
@@ -122,8 +122,8 @@
       "licence": "Use only under the Spamhaus DROP terms. This cache attributes Spamhaus and does not resell the lists.",
       "licence_url": "https://www.spamhaus.org/drop/",
       "role_note": "Autonomous systems listed by Spamhaus ASN-DROP. These are network listings, not attack paths, and are not drawn as globe arcs.",
-      "last_updated": "2026-12-28T18:26:44Z",
-      "fetched_at": "2026-12-28T19:04:46Z",
+      "last_updated": "2026-12-29T01:56:44Z",
+      "fetched_at": "2026-12-29T02:25:36Z",
       "ok": true,
       "error": null,
       "parsed_count": 507,
@@ -140,10 +140,10 @@
       "licence_url": "https://openphish.com/",
       "role_note": "Phishing URLs. A mapped country is the DB-IP country of an IP literal in the URL, not a victim. The file has no per-row timestamp, so these rows are left out of the 24 hour chart.",
       "last_updated": null,
-      "fetched_at": "2026-12-28T19:04:46Z",
+      "fetched_at": "2026-12-29T02:25:36Z",
       "ok": true,
       "error": null,
-      "parsed_count": 219,
+      "parsed_count": 300,
       "listed_count": 80
     },
     {
@@ -157,7 +157,7 @@
       "licence_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "role_note": "Vulnerabilities CISA lists as known to be exploited. They are not placed on the globe.",
       "last_updated": "2026-12-28T18:50:03Z",
-      "fetched_at": "2026-12-28T19:04:46Z",
+      "fetched_at": "2026-12-29T02:25:36Z",
       "ok": true,
       "error": null,
       "parsed_count": 1870,
@@ -182,7 +182,7 @@
     "spamhaus": 1768,
     "sslbl": 0,
     "asndrop": 507,
-    "openphish": 219,
+    "openphish": 300,
     "dshield_source_addresses": 474360,
     "dshield_source_reports": 721874074,
     "countries": 216,
@@ -4930,7 +4930,7 @@
     },
     {
       "type": "phishing",
-      "count": 219
+      "count": 300
     },
     {
       "type": "sensor-source",
@@ -5084,7 +5084,7 @@
     },
     {
       "severity": "medium",
-      "count": 238
+      "count": 319
     },
     {
       "severity": "low",
@@ -5093,7 +5093,7 @@
   ],
   "severity_note": "Severity is a local triage heuristic derived from published feed fields (for example ThreatFox confidence, Feodo C2 role, or CISA ransomware use). It is not a vendor-assigned score.",
   "timeline": {
-    "end": "2026-12-28T19:04:46Z",
+    "end": "2026-12-29T02:25:36Z",
     "hours": 24,
     "buckets": [
       0,
@@ -7219,7 +7219,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://liveoffice.framer.website/",
+      "title": "http://landmark-ledger-app-demo.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7241,7 +7241,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://u.gy/cV8G72",
+      "title": "https://www.barnestruck-portal.vercel.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7263,7 +7263,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.roblox.com.ss/games/125466848790058/UPDFur-Infection-Lite-VR?privateServerLinkCode=67290872946242764815068724158716",
+      "title": "http://www.greenval-portal.vercel.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7285,7 +7285,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://ilgixpromo.github.io/Promo/",
+      "title": "https://eliteelectric-shared-document-v23-sign-l03690.e-documents-mslive3650481.workers.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7307,7 +7307,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://connectw.com.au/Adobe/MyChart/",
+      "title": "https://fg03182-fluency-group-secdocs-review.profile-expolredoc-sec840360m.workers.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7329,7 +7329,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://nz9qr-7eu-3mfc-0kefj-15-11-2026-aa.pages.dev/",
+      "title": "https://vd03597634-shared-live-document-review-sign.quotation-document-038947.workers.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7351,7 +7351,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://login.yahoo.com.tlmco.org/config/login?.src=ym&.intl=us&.lang=en-US&.done=https%3A%2F%2Fmail.yahoo.com.tlmco.org%2F",
+      "title": "https://greenval-portal.vercel.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7373,7 +7373,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://login.tlmco.org/",
+      "title": "https://m3901083-labtend-shared-v23-c3850.profile-expolredoc-sec840360m.workers.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7395,7 +7395,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://wangyebandevvvv.vip/",
+      "title": "http://barnestruck-portal.vercel.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7417,7 +7417,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://support-coinbase-help.vercel.app/",
+      "title": "https://oz6311.craftum.io/#torynz@37a35f3295d992f871918819400e187c1d5f.com",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7439,7 +7439,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.facebooklogin21.blogspot.com/",
+      "title": "https://security-server-stat-h5n0.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7461,7 +7461,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://ciagenesis.com.br/praha/16309fa1e83339c48668/ras1.php",
+      "title": "http://static-page-for-nsdo-4xe4.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7483,7 +7483,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://help-istore.info/J4L",
+      "title": "https://docusign-share-page-0b4j.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7505,7 +7505,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://proflle-jutsu.com/",
+      "title": "http://nsdocusign-share-sta-z7xk.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7527,7 +7527,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.roblox.com.ss/games/121142713715926/Boys-And-Girls-Beach-Roleplay-RP?privateServerLinkCode=67290872946242764815068724158716",
+      "title": "http://sharepoint-server-st-q5en.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7549,7 +7549,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://u.gy/Nx3Moi",
+      "title": "http://security-server-stat-3g25.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7571,7 +7571,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://traction-thermal-desorption-bioreme.vercel.app/",
+      "title": "http://docusign-static-page-nj1v.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7593,7 +7593,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://io-en-com-trezo.pages.dev/robots.txt",
+      "title": "https://docusign-server-stat-pzaw.bolt.host/#salonhub@1716a7ceda0dc149289631f8fdb80c0adb17.org",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7615,7 +7615,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://connexion-orange-fr.weebly.com/",
+      "title": "https://docusign-server-stat-pzaw.bolt.host/#maral@a96b3cd66fff631fdd42ff971766a2d74276.org",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7637,7 +7637,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.facebookloginguidance.blogspot.com/",
+      "title": "https://mobiletornado.399202.com/67b0AxNzRkYTZmMwAQAKYozreYuPqM1HuI8wne95484mMwAQAKYozreYuPqM1ZmMwAQAKYozrereYuPqM1ZmM",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7659,7 +7659,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://en-suitstrexor.wasmer.app/",
+      "title": "http://docusign-server-stat-9rra.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7681,7 +7681,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://leager-ubs-live.wasmer.app/",
+      "title": "https://retailaicouncil.399202.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7703,7 +7703,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://aryan-agrawal88.github.io/Netflix-startingpage-clone",
+      "title": "https://docusign-server-stat-pzaw.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7725,7 +7725,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://khmerchambers.com/znt/",
+      "title": "https://nature-focus.399202.com/67ea5b0AxNzRkYTZmMwAQAKYozreYuPqM1HuI8wne95484mMwAQAKYozreYuPqM1ZmMwAQAKYozre",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7747,7 +7747,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/portal/customer-reviews/srp/-/R2F5KKCLUCARGM",
+      "title": "https://docusign-server-stat-6k6a.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7769,7 +7769,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://tajweed4all.org/app/",
+      "title": "https://docusign-server-stat-ge40.bolt.host/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7791,7 +7791,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://instagram-users.blogspot.com/",
+      "title": "http://nature-focus.399202.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7813,7 +7813,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.instagram-users.blogspot.com/",
+      "title": "http://scan-antenna.399202.com/86ta5wb0AxNzRkYTZmMwAQAKYozreYuPqM1Hul8wne95484mMwAQAKYozreYPqM1ZmMwAQAKYozgfet/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7835,7 +7835,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://spectrumusermailboxreport.vercel.app/",
+      "title": "http://s.teaqey.homes/p/ovq-egi/jmencser/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7857,7 +7857,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/Best-Sellers-Home-Kitchen-Countertop-Burners/zgbs/home-garden/13838451/ref=zg_bs_nav_home-garden_3_289913",
+      "title": "http://121ae2.rialona.at/stakings/cab3981ek.php",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7879,7 +7879,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://sp30ct-qavun-biz-lorek-zemix.pages.dev/",
+      "title": "https://facebookbfacebook.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7901,7 +7901,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/gp/new-releases/kitchen/17659096011/ref=zg_bs_tab_t_kitchen_bsnr",
+      "title": "http://sfrfr2.weebly.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7923,7 +7923,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://roblox.com.kz/games/8304191830/UPDATE-Anime-Adventures?privateServerLinkCode=08708916779211882242063190339464",
+      "title": "http://sfrfr3.weebly.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7945,7 +7945,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://santander-pt.weebly.com/",
+      "title": "https://login-sh1pm0ney.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7967,7 +7967,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://whataswrturwgfhepp.vip/",
+      "title": "https://log1n-shipmoney.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -7989,7 +7989,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://www.skype-planet.xyz/",
+      "title": "http://www.kuucoenlogiusa.godaddysites.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8011,7 +8011,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/stores/page/81A65E16-6F1C-4400-9A01-706C720B47EB",
+      "title": "http://www.my-instagram-clone-chi.vercel.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8033,7 +8033,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B00HSC9F2C/ref=zg_bs_g_120225718011_d_sccl_8_cr/140-8023378-7257103",
+      "title": "https://kzu0-8.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8055,7 +8055,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://iclouudaccount.isa-hockeynut.com/",
+      "title": "http://kzg42xuo-l4p8n1jdns-8rnl4pw9d-50n64s8w.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8077,7 +8077,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/portal/customer-reviews/srp/-/R1DS8Y2271HIT3",
+      "title": "https://blainebrasseur-cubuvia.pages.dev/help/contact/297381565325342",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8099,7 +8099,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://faceebook.blogspot.com/",
+      "title": "https://itsaabi.github.io/camphish/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8121,7 +8121,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.faceebook.blogspot.com/",
+      "title": "https://shared-document-reviews-pppp.secapspa-it.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8143,7 +8143,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://alive-closet-323508.framer.app/",
+      "title": "https://get-to-190312210.pages.dev/help/contact/773256317130986",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8165,7 +8165,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://softly-gracie-614.rehost.page/proom.html",
+      "title": "https://blainebrasseur-cubuvia.pages.dev/2606%3A4700%3A310c%3A%3Aac42%3A2f05appeals/submit-appeal-form/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8187,7 +8187,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://soporte-ln.com/aU3VJ0FMPL6/",
+      "title": "https://blainebrasseur-cubuvia.pages.dev/2606%3A4700%3A310c%3A%3Aac42%3A2f05appeals/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8209,7 +8209,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://instantes.kedigital.es/AR24-YEELEN/auth",
+      "title": "https://jus-sup-21399932.pages.dev/help/contact/252399733025181",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8231,7 +8231,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://instantes.kedigital.es//AR24-YEELEN/",
+      "title": "https://my-instagram-clone-chi.vercel.app/registration",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8253,7 +8253,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www-redirection-utilisateur.com/mtr/dossier/",
+      "title": "https://facebook-rus.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8275,7 +8275,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://www.exodusonline.app/",
+      "title": "https://www.facebook-rus.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8297,7 +8297,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.exodusonline.app/session/login",
+      "title": "https://nenadic.net/secure.wm-no.glb.mail/comcast.net/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8319,7 +8319,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://auth-sunrise.weebly.com/",
+      "title": "https://nenadic.net/secure.wm-no.glb.mail/comcast.net",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8341,7 +8341,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://soporte-jr.com/aU3VJ0FMPL6/",
+      "title": "http://statement-u8xyyn.amplify.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8363,7 +8363,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://soporte-jc.com/aU3VJ0FMPL6/",
+      "title": "https://potomacdb.amplify.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8385,7 +8385,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://wadsfsfwegellll.shop/",
+      "title": "http://americathebountifulshow.amplify.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8407,7 +8407,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B0HDPZ8HH4/ref=zg_bsnr_g_3204005011_d_sccl_10_cr/139-7829441-7324830",
+      "title": "http://siebertconstructioninc.amplify.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8429,7 +8429,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://f.digitalmaillane.com/igit/4/4v0otmbMvofevdw7nhMrjyMpcz0xbM6hmMjjbMu7MnMg",
+      "title": "http://allfile.dft4qud89kpcy.amplifyapp.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8451,7 +8451,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://aramex.track-el.com/",
+      "title": "http://mavdani-velkari-zermuko.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8473,7 +8473,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://jovial-tapioca-418b39.netlify.app/",
+      "title": "http://zavdani-kervzelo-kavmari.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8495,7 +8495,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://vocal-treacle-c38018.netlify.app/",
+      "title": "https://dazvuko-velkari-ruldoro.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8517,7 +8517,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://coinbase-support-center.com/",
+      "title": "http://lorqumi-kxt-zemveta-r3t8hk49.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8539,7 +8539,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://jus-sup-21399932.pages.dev/favicon.icoappeals/submit-appeal-form/return/",
+      "title": "http://zermelo-kervdani-mavlori.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8561,7 +8561,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://sparkly-tulumba-08dc84.netlify.app/",
+      "title": "http://pzxqn04mjwy-lktvrren-7u6v8g-ds522a.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8583,7 +8583,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B0000645YM/ref=zg_bs_g_289913_d_sccl_18_cr/137-7022948-7435964",
+      "title": "http://mavdoro-rulmuko-kavzelo.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8605,7 +8605,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://cravath.online-verify-msg-esl.cfd/",
+      "title": "https://kervmari-zulkelo-zavdani.pages.dev/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8627,7 +8627,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.roblox.com.ss/games/123974602339071/UP-Just-a-baseplate?privateServerLinkCode=84402976862449118765266085399145",
+      "title": "https://dichvunhantien24s.online/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8649,7 +8649,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://online-verify-msg-esl.cfd/",
+      "title": "https://www.free-robux-20.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8671,7 +8671,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://my-instagram-clone-chi.vercel.app/",
+      "title": "https://your-robux-here.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8693,7 +8693,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://vorquazendralis-plenmorvexium-zunbravolix-qelthar.pages.dev/welcome?welcome=2365961063684928&sttnap=2365961063684928&class_namenap=450%20Aesthetics%20Dental%20Group",
+      "title": "https://www.maria-minee.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8715,7 +8715,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://alert-claim-verify-esl-org.sbs/",
+      "title": "https://maria-minee.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8737,7 +8737,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://www.coinbase-beryl.vercel.app/",
+      "title": "http://www.robux90k.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8759,7 +8759,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B0CXVMQ3DB/ref=zg_bs_g_3204005011_d_sccl_30_cr/137-8725659-4029913",
+      "title": "https://r0bl00x.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8781,7 +8781,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://aramex.deliverystatus-au.com/",
+      "title": "http://www.therealsuperiorcards1.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8803,7 +8803,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B0C7LVRSRP/ref=zg_bs_g_3204005011_d_sccl_12_cr/137-8725659-4029913",
+      "title": "https://claim-r0bux-100k.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8825,7 +8825,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://blainebrasseur-cubuvia.pages.dev/2606%3A4700%3A310c%3A%3Aac42%3A2f05appeals/submit-appeal-form/return/",
+      "title": "http://robux90k.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8847,7 +8847,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://facebook-support-contact.vercel.app/",
+      "title": "http://risamarisa1.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8869,7 +8869,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://blainebrasseur-cubuvia.pages.dev/help/contact/845111029706857appeals/submit-appeal-form/return/",
+      "title": "http://rbxkunyuk.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8891,7 +8891,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/portal/customer-reviews/srp/-/R29SQN7XH2X8DZ",
+      "title": "http://rbxx255.netlify.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8913,7 +8913,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B07GB3NVN1/ref=zg_bs_g_beauty_d_sccl_16_cr/135-7394876-1175945",
+      "title": "http://lustrous-shortbread-50b496.netlify.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8935,7 +8935,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://citibank-billing.framer.website/",
+      "title": "http://rbxforkids.netlify.app/",
       "observed_at": null,
       "ip": null,
       "country": null,
@@ -8957,7 +8957,7 @@
     {
       "feed": "openphish",
       "threat_type": "phishing",
-      "title": "https://view.page/zx7ELj",
+      "title": "http://free-robux-20.blogspot.com/",
       "observed_at": null,
       "ip": null,
       "country": null,

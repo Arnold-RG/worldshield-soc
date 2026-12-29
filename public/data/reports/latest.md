@@ -1,13 +1,13 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-28T19:04:56Z (rule-based analyst).
-- Snapshot generated: 2026-12-28T19:04:46Z.
+- Report generated: 2026-12-29T02:25:50Z (rule-based analyst).
+- Snapshot generated: 2026-12-29T02:25:36Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-28T19:04:46Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+WorldShield SOC refreshed its public-feed cache at 2026-12-29T02:25:36Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
 The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 507 ASN-DROP listings; 474,360 DShield source addresses (721,874,074 sensor reports, about the last 30 days); 1,870 CISA KEV catalog entries.
 The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (95,002 source addresses), People's Republic of China (64,741 source addresses), Russia (30,098 source addresses), Canada (25,153 source addresses), Brazil (13,689 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
@@ -19,7 +19,7 @@ No fetched feed publishes a victim or target country, so this report does not ra
 
 Each bar counts timestamps carried by the feeds during that hour of this cache window. An empty bar means those feeds had no timestamp then, not that an attack did not happen.
 No feed timestamps fell inside this 24-hour cache window, so the timeline is empty. That is a property of the stamps, not evidence that nothing happened.
-Threat-type counts over the full parse, not only the 24-hour window: drop-listing (1,768), phishing (219), sensor-source (100), QakBot (4), Emotet (1).
+Threat-type counts over the full parse, not only the 24-hour window: drop-listing (1,768), phishing (300), sensor-source (100), QakBot (4), Emotet (1).
 
 ## Top threats
 
@@ -46,7 +46,7 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - AS3563 (PILOT-ASN, country US): 1 listings or indicators.
 - AS5060 (DE-KAT, country NL): 1 listings or indicators.
 - AS5061 (DRH-RND, country NL): 1 listings or indicators.
-**Local triage severity on parsed events:** high 1,773, medium 238, low 81. See the method section for how these labels are assigned.
+**Local triage severity on parsed events:** high 1,773, medium 319, low 81. See the method section for how these labels are assigned.
 **Recent CISA Known Exploited Vulnerabilities (catalog dates, not exploit timestamps):**
 - CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (SonicWall SMA1000 Appliances), added 2026-12-28, ransomware campaign use: Unknown.
 - CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability (Six Apart Movable Type), added 2026-12-28, ransomware campaign use: Unknown.
