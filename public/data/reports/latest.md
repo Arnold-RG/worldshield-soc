@@ -1,17 +1,17 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-30T11:20:40Z (rule-based analyst).
-- Snapshot generated: 2026-12-30T11:20:31Z.
+- Report generated: 2026-12-30T18:43:51Z (rule-based analyst).
+- Snapshot generated: 2026-12-30T18:43:42Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-30T11:20:31Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 505 ASN-DROP listings; 505,074 DShield source addresses (731,572,671 sensor reports, about the last 30 days); 1,874 CISA KEV catalog entries.
-The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (100,858 source addresses), People's Republic of China (69,328 source addresses), Russia (35,310 source addresses), Canada (27,143 source addresses), Brazil (14,228 source addresses).
+WorldShield SOC refreshed its public-feed cache at 2026-12-30T18:43:42Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 505 ASN-DROP listings; 514,123 DShield source addresses (743,166,908 sensor reports, about the last 30 days); 1,882 CISA KEV catalog entries.
+The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (103,088 source addresses), People's Republic of China (70,158 source addresses), Russia (36,470 source addresses), Canada (28,008 source addresses), Brazil (14,414 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
-The newest CISA KEV entry in this cache is CVE-2026-161211 (Validator Nu.Validator Improper Control of Generation of Code Vulnerability), added 2026-12-29.
+The newest CISA KEV entry in this cache is CVE-2026-107105 (Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability), added 2026-12-30.
 Feeds that did not return usable data in this run: abuse.ch URLhaus, abuse.ch ThreatFox. Treat those panels as stale.
 No fetched feed publishes a victim or target country, so this report does not rank target countries or draw attack paths.
 
@@ -24,14 +24,14 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 ## Top threats
 
 **Source countries (DShield source addresses, about 30 days of sensor reports):**
-- United States of America (US): 100,858 — DShield source addresses located in this country.
-- People's Republic of China (CN): 69,328 — DShield source addresses located in this country.
-- Russia (RU): 35,310 — DShield source addresses located in this country.
-- Canada (CA): 27,143 — DShield source addresses located in this country.
-- Brazil (BR): 14,228 — DShield source addresses located in this country.
-- Germany (DE): 12,856 — DShield source addresses located in this country.
-- India (IN): 12,089 — DShield source addresses located in this country.
-- Ukraine (UA): 11,744 — DShield source addresses located in this country.
+- United States of America (US): 103,088 — DShield source addresses located in this country.
+- People's Republic of China (CN): 70,158 — DShield source addresses located in this country.
+- Russia (RU): 36,470 — DShield source addresses located in this country.
+- Canada (CA): 28,008 — DShield source addresses located in this country.
+- Brazil (BR): 14,414 — DShield source addresses located in this country.
+- Germany (DE): 13,110 — DShield source addresses located in this country.
+- India (IN): 12,380 — DShield source addresses located in this country.
+- Ukraine (UA): 11,800 — DShield source addresses located in this country.
 **Malware families (from tags the feeds themselves published):**
 - QakBot: 4 indicators in the full parse.
 - Emotet: 1 indicators in the full parse.
@@ -48,18 +48,18 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - AS5061 (DRH-RND, country NL): 1 listings or indicators.
 **Local triage severity on parsed events:** high 1,773, medium 319, low 81. See the method section for how these labels are assigned.
 **Recent CISA Known Exploited Vulnerabilities (catalog dates, not exploit timestamps):**
-- CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability (Validator Nu.Validator), added 2026-12-29, ransomware campaign use: Unknown.
-- CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (pluginsGLPI GenericObject), added 2026-12-29, ransomware campaign use: Unknown.
-- CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (GLPI Project / Teclib GLPI), added 2026-12-29, ransomware campaign use: Unknown.
-- CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability (CAREL boss Supervisors), added 2026-12-29, ransomware campaign use: Unknown.
-- CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (SonicWall SMA1000 Appliances), added 2026-12-28, ransomware campaign use: Unknown.
-- CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability (Six Apart Movable Type), added 2026-12-28, ransomware campaign use: Unknown.
-- CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (Rocket Software Rocket Terminal Emulator), added 2026-12-28, ransomware campaign use: Unknown.
-- CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (Quantum CatDV), added 2026-12-23, ransomware campaign use: Unknown.
+- CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (Trellix Trellix HX Console), added 2026-12-30, ransomware campaign use: Unknown.
+- CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability (Broadcom VMware vCenter), added 2026-12-30, ransomware campaign use: Unknown.
+- CVE-2026-13403: Trellix HX Console Server-Side Request Forgery Vulnerability (Trellix Trellix HX Console), added 2026-12-30, ransomware campaign use: Unknown.
+- CVE-2026-107101: Trellix HX Console Authentication Bypass by Spoofing Vulnerability (Trellix Trellix HX Console), added 2026-12-30, ransomware campaign use: Unknown.
+- CVE-2026-94182: PaperCut NG/MF Weak Authentication Vulnerability (PaperCut PaperCut NG/MF), added 2026-12-30, ransomware campaign use: Unknown.
+- CVE-2026-160616: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability (PaperCut PaperCut NG/MF), added 2026-12-30, ransomware campaign use: Unknown.
+- CVE-2026-160618: PaperCut MF External Control of File Name or Path Vulnerability (PaperCut NG/MF), added 2026-12-30, ransomware campaign use: Unknown.
+- CVE-2026-160619: PaperCut MF Deserialization of Untrusted Data Vulnerability (PaperCut MF), added 2026-12-30, ransomware campaign use: Unknown.
 
 ## Recommended actions
 
-1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-161211, CVE-2026-52728, CVE-2020-15175, CVE-2026-149358, CVE-2026-152654, CVE-2026-139968). Confirm exposure against local inventory before treating a CVE as relevant.
+1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-107105, CVE-2026-149566, CVE-2026-13403, CVE-2026-107101, CVE-2026-94182, CVE-2026-160616). Confirm exposure against local inventory before treating a CVE as relevant.
 2. Block Feodo Tracker C2 addresses at the perimeter and review outbound traffic to those hosts. The Feodo country field is the location of the C2 address, not a victim country.
 3. Apply Spamhaus DROP and ASN-DROP listings only under Spamhaus terms, and only as a network-control input. Do not republish the raw lists.
 4. Hunt in local telemetry for the malware families that appear most often in this cache: QakBot, Emotet. Family names are the ones the feeds published.
