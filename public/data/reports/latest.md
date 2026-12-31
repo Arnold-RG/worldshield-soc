@@ -1,17 +1,17 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-31T14:55:29Z (rule-based analyst).
-- Snapshot generated: 2026-12-31T14:55:20Z.
+- Report generated: 2026-12-31T21:25:15Z (rule-based analyst).
+- Snapshot generated: 2026-12-31T21:25:06Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-31T14:55:20Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 506 ASN-DROP listings; 588,282 DShield source addresses (752,213,395 sensor reports, about the last 30 days); 1,882 CISA KEV catalog entries.
+WorldShield SOC refreshed its public-feed cache at 2026-12-31T21:25:06Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 506 ASN-DROP listings; 588,282 DShield source addresses (752,213,395 sensor reports, about the last 30 days); 1,883 CISA KEV catalog entries.
 The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (115,906 source addresses), People's Republic of China (80,129 source addresses), Russia (43,118 source addresses), Canada (31,138 source addresses), Brazil (16,506 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
-The newest CISA KEV entry in this cache is CVE-2026-107105 (Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability), added 2026-12-30.
+The newest CISA KEV entry in this cache is CVE-2026-160777 (Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability), added 2026-12-31.
 Feeds that did not return usable data in this run: abuse.ch URLhaus, abuse.ch ThreatFox. Treat those panels as stale.
 No fetched feed publishes a victim or target country, so this report does not rank target countries or draw attack paths.
 
@@ -48,6 +48,7 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - AS5061 (DRH-RND, country NL): 1 listings or indicators.
 **Local triage severity on parsed events:** high 1,773, medium 319, low 81. See the method section for how these labels are assigned.
 **Recent CISA Known Exploited Vulnerabilities (catalog dates, not exploit timestamps):**
+- CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability (Halo Service Solutions HaloPSA), added 2026-12-31, ransomware campaign use: Unknown.
 - CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (Trellix Trellix HX Console), added 2026-12-30, ransomware campaign use: Unknown.
 - CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability (Broadcom VMware vCenter), added 2026-12-30, ransomware campaign use: Unknown.
 - CVE-2026-13403: Trellix HX Console Server-Side Request Forgery Vulnerability (Trellix Trellix HX Console), added 2026-12-30, ransomware campaign use: Unknown.
@@ -55,11 +56,10 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 - CVE-2026-94182: PaperCut NG/MF Weak Authentication Vulnerability (PaperCut PaperCut NG/MF), added 2026-12-30, ransomware campaign use: Unknown.
 - CVE-2026-160616: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability (PaperCut PaperCut NG/MF), added 2026-12-30, ransomware campaign use: Unknown.
 - CVE-2026-160618: PaperCut MF External Control of File Name or Path Vulnerability (PaperCut NG/MF), added 2026-12-30, ransomware campaign use: Unknown.
-- CVE-2026-160619: PaperCut MF Deserialization of Untrusted Data Vulnerability (PaperCut MF), added 2026-12-30, ransomware campaign use: Unknown.
 
 ## Recommended actions
 
-1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-107105, CVE-2026-149566, CVE-2026-13403, CVE-2026-107101, CVE-2026-94182, CVE-2026-160616). Confirm exposure against local inventory before treating a CVE as relevant.
+1. Prioritize patching of the newest CISA KEV entries in this cache (CVE-2026-160777, CVE-2026-107105, CVE-2026-149566, CVE-2026-13403, CVE-2026-107101, CVE-2026-94182). Confirm exposure against local inventory before treating a CVE as relevant.
 2. Block Feodo Tracker C2 addresses at the perimeter and review outbound traffic to those hosts. The Feodo country field is the location of the C2 address, not a victim country.
 3. Apply Spamhaus DROP and ASN-DROP listings only under Spamhaus terms, and only as a network-control input. Do not republish the raw lists.
 4. Hunt in local telemetry for the malware families that appear most often in this cache: QakBot, Emotet. Family names are the ones the feeds published.
