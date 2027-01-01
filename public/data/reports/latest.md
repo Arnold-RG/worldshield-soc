@@ -1,15 +1,15 @@
 # WorldShield SOC report
 
-- Report generated: 2026-12-31T21:25:15Z (rule-based analyst).
-- Snapshot generated: 2026-12-31T21:25:06Z.
+- Report generated: 2027-01-01T02:11:27Z (rule-based analyst).
+- Snapshot generated: 2027-01-01T02:11:19Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2026-12-31T21:25:06Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 506 ASN-DROP listings; 588,282 DShield source addresses (752,213,395 sensor reports, about the last 30 days); 1,883 CISA KEV catalog entries.
-The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (115,906 source addresses), People's Republic of China (80,129 source addresses), Russia (43,118 source addresses), Canada (31,138 source addresses), Brazil (16,506 source addresses).
+WorldShield SOC refreshed its public-feed cache at 2027-01-01T02:11:19Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 506 ASN-DROP listings; 588,914 DShield source addresses (762,546,310 sensor reports, about the last 30 days); 1,883 CISA KEV catalog entries.
+The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (116,066 source addresses), People's Republic of China (80,158 source addresses), Russia (43,158 source addresses), Canada (31,165 source addresses), Brazil (16,510 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
 The newest CISA KEV entry in this cache is CVE-2026-160777 (Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability), added 2026-12-31.
 Feeds that did not return usable data in this run: abuse.ch URLhaus, abuse.ch ThreatFox. Treat those panels as stale.
@@ -24,14 +24,14 @@ Threat-type counts over the full parse, not only the 24-hour window: drop-listin
 ## Top threats
 
 **Source countries (DShield source addresses, about 30 days of sensor reports):**
-- United States of America (US): 115,906 — DShield source addresses located in this country.
-- People's Republic of China (CN): 80,129 — DShield source addresses located in this country.
-- Russia (RU): 43,118 — DShield source addresses located in this country.
-- Canada (CA): 31,138 — DShield source addresses located in this country.
-- Brazil (BR): 16,506 — DShield source addresses located in this country.
-- Germany (DE): 14,725 — DShield source addresses located in this country.
-- India (IN): 14,453 — DShield source addresses located in this country.
-- Ukraine (UA): 13,335 — DShield source addresses located in this country.
+- United States of America (US): 116,066 — DShield source addresses located in this country.
+- People's Republic of China (CN): 80,158 — DShield source addresses located in this country.
+- Russia (RU): 43,158 — DShield source addresses located in this country.
+- Canada (CA): 31,165 — DShield source addresses located in this country.
+- Brazil (BR): 16,510 — DShield source addresses located in this country.
+- Germany (DE): 14,792 — DShield source addresses located in this country.
+- India (IN): 14,465 — DShield source addresses located in this country.
+- Ukraine (UA): 13,341 — DShield source addresses located in this country.
 **Malware families (from tags the feeds themselves published):**
 - QakBot: 4 indicators in the full parse.
 - Emotet: 1 indicators in the full parse.
