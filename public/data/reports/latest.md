@@ -1,14 +1,14 @@
 # WorldShield SOC report
 
-- Report generated: 2027-01-01T09:48:53Z (rule-based analyst).
-- Snapshot generated: 2027-01-01T09:48:43Z.
+- Report generated: 2027-01-01T18:14:43Z (rule-based analyst).
+- Snapshot generated: 2027-01-01T18:14:34Z.
 - Label: Near-real-time cached threat activity from public feeds.
 - This is a near-real-time cached snapshot built by the fetch job. It is not a live attack stream.
 
 ## Executive summary
 
-WorldShield SOC refreshed its public-feed cache at 2027-01-01T09:48:43Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
-The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 506 ASN-DROP listings; 626,157 DShield source addresses (765,570,261 sensor reports, about the last 30 days); 1,883 CISA KEV catalog entries.
+WorldShield SOC refreshed its public-feed cache at 2027-01-01T18:14:34Z. 7 of 9 feeds returned data. Figures below are counts from those cached parses, not a live detection stream.
+The parse includes 5 Feodo Tracker C2 addresses; 1,768 Spamhaus DROP networks; 507 ASN-DROP listings; 626,157 DShield source addresses (765,570,261 sensor reports, about the last 30 days); 1,883 CISA KEV catalog entries.
 The highest DShield source-address counts, by country of the source and not of a victim, are United States of America (121,409 source addresses), People's Republic of China (84,473 source addresses), Russia (45,791 source addresses), Canada (33,411 source addresses), Brazil (17,646 source addresses).
 The most frequently tagged malware families in this cache are QakBot (4), Emotet (1).
 The newest CISA KEV entry in this cache is CVE-2026-160777 (Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability), added 2026-12-31.
